@@ -1,0 +1,2359 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陳妤瑄 Tina｜跨界專案經理 × 品牌行銷 × 教育產品研發</title>
+  <meta name="description" content="陳妤瑄 (Tina Chen) 個人作品集網站。依服務公司獨立呈現 7 大單位、17 件跨產業專案實績，兼具求職面試專業度與商業接案轉換力。" />
+
+  <!-- Google Fonts: Cormorant Garamond, Noto Serif TC, Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF8F5',
+            surface: '#FFFFFF',
+            stoneBg: '#F3EFEA',
+            ink: '#242220',
+            muted: '#6B655F',
+            terracotta: '#B85D3B',
+            terracottaDark: '#96482B',
+            terracottaTint: '#F4E8E1',
+            sage: '#4A6B5D',
+            sageTint: '#E8F0EC',
+            hairline: '#E8E2D9',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            serifTC: ['"Noto Serif TC"', 'serif'],
+            sansTC: ['"Noto Sans TC"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -12px rgba(36, 34, 32, 0.08)',
+            cardHover: '0 18px 38px -14px rgba(184, 93, 59, 0.16)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #242220;
+      font-family: "Noto Sans TC", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Hide scrollbars on horizontal filter rows */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Subtle custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D9D1C7;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B85D3B;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    /* Visitor Mode: hide all edit-only controls cleanly */
+    body.visitor-mode .edit-only {
+      display: none !important;
+    }
+    body.visitor-mode .portrait-clickable {
+      cursor: default !important;
+    }
+
+    /* Drag-to-pan cursor & Rule of Thirds Grid */
+    .pan-surface {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .pan-surface.can-pan {
+      cursor: grab;
+    }
+    .pan-surface.is-dragging {
+      cursor: grabbing;
+    }
+
+    .thirds-grid {
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      pointer-events: none;
+    }
+    .pan-surface.is-dragging .thirds-grid,
+    .pan-surface.show-grid:hover .thirds-grid {
+      opacity: 1;
+    }
+
+    /* Custom Range Slider */
+    input[type="range"].editorial-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 5px;
+      border-radius: 9999px;
+      background: #E8E2D9;
+      outline: none;
+    }
+    input[type="range"].editorial-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #B85D3B;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(36, 34, 32, 0.22);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].editorial-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+    input[type="range"].editorial-slider::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #B85D3B;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(36, 34, 32, 0.22);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink selection:bg-terracottaTint selection:text-ink overflow-x-hidden" data-default-mode="edit">
+
+  <!-- Preloaded media data placeholder for exported standalone HTML -->
+  <script id="preloaded-media-script">window.__PRELOADED_MEDIA__ = null;</script>
+
+  <!-- ==================== 1. STICKY NAVBAR ==================== -->
+  <header id="navbar" class="sticky top-0 z-40 w-full bg-paper/90 backdrop-blur-md border-b border-hairline transition-all">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-baseline gap-2 group focus:outline-none">
+        <span class="font-display text-2xl font-semibold tracking-wider text-ink group-hover:text-terracotta transition-colors">
+          TINA CHEN.
+        </span>
+        <span class="text-xs sm:text-sm font-medium text-muted">陳妤瑄</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#about" class="hover:text-terracotta transition-colors py-1">關於我</a>
+        <a href="#portfolio" class="hover:text-terracotta transition-colors py-1">作品集</a>
+        <a href="#resume" class="hover:text-terracotta transition-colors py-1">經歷與技能</a>
+        <a href="#services" class="hover:text-terracotta transition-colors py-1">接案服務</a>
+        <a href="#contact" class="hover:text-terracotta transition-colors py-1">聯絡合作</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-terracotta text-white text-sm font-medium hover:bg-terracottaDark transition-all shadow-xs">
+          預約合作／面試
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="開啟導覽選單" class="md:hidden p-2.5 rounded-full border border-hairline bg-surface text-ink hover:bg-stoneBg transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE DRAWER ==================== -->
+  <div id="mobileDrawer" class="fixed inset-0 z-50 hidden">
+    <div id="drawerBackdrop" class="absolute inset-0 bg-ink/40 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 h-full w-72 max-w-[82vw] bg-paper border-l border-hairline p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-hairline">
+          <span class="font-display text-xl font-semibold tracking-wider text-ink">TINA CHEN.</span>
+          <button id="closeDrawerBtn" type="button" aria-label="關閉選單" class="p-2 rounded-full hover:bg-stoneBg text-muted">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <nav class="mt-6 flex flex-col gap-2 text-base font-medium text-ink">
+          <a href="#about" class="drawer-link px-3 py-3 rounded-xl hover:bg-stoneBg transition-colors">關於我</a>
+          <a href="#portfolio" class="drawer-link px-3 py-3 rounded-xl hover:bg-stoneBg transition-colors">作品集</a>
+          <a href="#resume" class="drawer-link px-3 py-3 rounded-xl hover:bg-stoneBg transition-colors">經歷與技能</a>
+          <a href="#services" class="drawer-link px-3 py-3 rounded-xl hover:bg-stoneBg transition-colors">接案服務</a>
+          <a href="#contact" class="drawer-link px-3 py-3 rounded-xl hover:bg-stoneBg transition-colors">聯絡合作</a>
+        </nav>
+      </div>
+      <div class="pt-5 border-t border-hairline">
+        <a href="#contact" class="drawer-link w-full inline-flex items-center justify-center px-5 py-3 rounded-full bg-terracotta text-white text-sm font-medium hover:bg-terracottaDark transition-colors">
+          預約合作／面試
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="pt-12 pb-16 sm:pt-20 sm:pb-24 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Column -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-terracottaTint border border-terracotta/20 text-terracottaDark text-xs sm:text-sm font-medium">
+              <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+              <span>求職面試 × 品牌接案</span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-serifTC text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight text-ink leading-[1.18]">
+                陳妤瑄 <span class="font-display font-medium italic text-terracotta">Tina</span>
+              </h1>
+              <p class="text-base sm:text-lg font-medium text-sage">
+                跨界專案經理｜行銷企劃｜產品研發與品牌內容操盤手
+              </p>
+              <p class="text-muted text-[15px] sm:text-base leading-loose max-w-2xl pt-1">
+                畢業於<strong class="text-ink font-medium">中原大學設計學士原住民專班</strong>，擁有 5 年以上跨產業企劃與專案實戰經驗，橫跨教育產品研發、農食永續、室內設計、政府社企標案、3C 電商與日系保養品。擅長整合策略思考與視覺敘事，讓每個品牌專案穩健落地。
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#portfolio" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-white text-sm sm:text-base font-medium hover:bg-terracottaDark transition-all shadow-soft hover:shadow-cardHover">
+                <span>瀏覽作品集</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-surface border border-hairline text-ink text-sm sm:text-base font-medium hover:border-terracotta hover:text-terracotta transition-all">
+                <span>洽談合作／面試</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Oval Portrait Frame with Interactive Adjuster -->
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-end reveal">
+            <div class="relative w-72 sm:w-80">
+              <!-- Editorial Sparkles -->
+              <svg class="w-7 h-7 text-terracotta/80 absolute -top-2 -right-3 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0L14.4 9.6L24 12L14.4 14.4L12 24L9.6 14.4L0 12L9.6 9.6L12 0Z"/>
+              </svg>
+              <svg class="w-5 h-5 text-sage/75 absolute bottom-14 -left-4 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0L14.4 9.6L24 12L14.4 14.4L12 24L9.6 14.4L0 12L9.6 9.6L12 0Z"/>
+              </svg>
+
+              <!-- Outer Oval Ring -->
+              <div class="p-3 rounded-[160px] border border-ink/20 bg-surface shadow-soft">
+                <div id="portraitTrigger" role="button" tabindex="0" title="點擊上傳或調整個人形象照"
+                  class="portrait-clickable relative w-full aspect-[3/4] rounded-[150px] overflow-hidden bg-stoneBg border border-hairline flex flex-col items-center justify-center cursor-pointer group">
+                  <!-- Image Element (controlled by JS transform) -->
+                  <img id="heroPortraitImg" src="" alt="陳妤瑄 Tina 形象照" class="hidden w-full h-full pointer-events-none select-none" />
+
+                  <!-- Empty Placeholder -->
+                  <div id="heroPortraitPlaceholder" class="flex flex-col items-center justify-center text-center px-6 transition-transform duration-500 group-hover:scale-105">
+                    <div class="w-24 h-24 rounded-full border border-terracotta/30 bg-paper/90 flex items-center justify-center mb-4">
+                      <span class="font-display text-4xl font-medium tracking-widest text-terracotta">TC</span>
+                    </div>
+                    <p class="font-display italic text-xl text-ink/85">Yu Hsuan Chen</p>
+                    <p class="text-[11px] tracking-[0.2em] uppercase text-muted mt-1">Portfolio</p>
+                  </div>
+
+                  <!-- Hover Overlay (edit-only) -->
+                  <div class="edit-only absolute inset-0 bg-ink/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <span id="heroHoverBadge" class="px-4 py-2 rounded-full bg-surface text-ink text-xs font-medium shadow">
+                      點擊上傳個人形象照
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Subtle Edit Pill Bar Below Portrait (edit-only) -->
+              <div class="edit-only mt-3.5 flex items-center justify-center gap-2">
+                <button type="button" id="heroUploadPillBtn"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs font-medium text-ink hover:border-terracotta hover:text-terracotta transition-colors shadow-xs">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                  </svg>
+                  <span id="heroUploadPillText">上傳形象照</span>
+                </button>
+                <button type="button" id="heroAdjustPillBtn"
+                  class="hidden inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-terracottaTint border border-terracotta/30 text-xs font-medium text-terracottaDark hover:bg-terracotta hover:text-white transition-colors">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                  </svg>
+                  <span>調整形象照</span>
+                </button>
+              </div>
+              <input id="heroPortraitInput" type="file" accept="image/*" class="hidden" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Quantified Achievement Cards -->
+        <div class="mt-14 sm:mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <div class="bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs hover:border-terracotta/40 transition-colors">
+            <p class="font-display text-3xl sm:text-4xl font-semibold text-terracotta">5+ 年</p>
+            <p class="text-sm font-semibold text-ink mt-1.5">跨產業企劃與專案實戰</p>
+            <p class="mt-1 text-xs sm:text-sm text-muted leading-relaxed">橫跨 7 大領域與品牌，兼具策略與落地執行力</p>
+          </div>
+          <div class="bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs hover:border-terracotta/40 transition-colors">
+            <p class="font-display text-3xl sm:text-4xl font-semibold text-terracotta">21+ 場</p>
+            <p class="text-sm font-semibold text-ink mt-1.5">實體講座與手作活動籌辦</p>
+            <p class="mt-1 text-xs sm:text-sm text-muted leading-relaxed">創業講座、手作體驗、國際食品展與大型市集</p>
+          </div>
+          <div class="bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs hover:border-terracotta/40 transition-colors">
+            <p class="font-display text-3xl sm:text-4xl font-semibold text-sage">2 項大獎</p>
+            <p class="text-sm font-semibold text-ink mt-1.5">尤努斯獎 × 綠色願景獎</p>
+            <p class="mt-1 text-xs sm:text-sm text-muted leading-relaxed">協助執行地方型 SBIR 與永續品牌獲獎專案</p>
+          </div>
+          <div class="bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs hover:border-terracotta/40 transition-colors">
+            <p class="font-display text-3xl sm:text-4xl font-semibold text-terracotta">1.5 萬+</p>
+            <p class="text-sm font-semibold text-ink mt-1.5">單支產品影音觀看成效</p>
+            <p class="mt-1 text-xs sm:text-sm text-muted leading-relaxed">產品腳本、IG Reels 企劃與短影音剪輯實績</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ABOUT SECTION ==================== -->
+    <section id="about" class="py-16 sm:py-20 px-5 sm:px-8 border-t border-hairline">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-10 reveal">
+          <div class="lg:col-span-4">
+            <p class="font-display italic text-lg text-terracotta tracking-wide">About Me</p>
+            <h2 class="font-serifTC text-3xl sm:text-4xl font-semibold text-ink mt-1">關於我與核心優勢</h2>
+          </div>
+          <div class="lg:col-span-8 text-muted text-[15px] leading-loose space-y-3">
+            <p>
+              我畢業於中原大學設計學士原住民專班，高中主修日文。成長於單親家庭、身為長姐的我，從小養成獨立思考、主動解決問題與高度責任感，也在半工半讀中累積紮實的溝通與應變底蘊。
+            </p>
+            <p>
+              職涯一路從日系保養電商、3C 產品企劃、政府社企標案履約、室內設計行銷影音、永續農食專案經理，走到現任教育產品研發課長——這段跨界歷程讓我能以<strong class="text-ink font-medium">「系統化推進」</strong>搭配<strong class="text-ink font-medium">「設計美感與敘事溫度」</strong>，精準達成品牌與商業目標。
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+          <div class="bg-surface rounded-2xl border border-hairline p-6 shadow-xs">
+            <span class="font-display text-2xl font-semibold text-terracotta">01</span>
+            <h3 class="font-serifTC text-lg font-semibold text-ink mt-2">系統化專案推進</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              熟悉政府標案履約、跨部門時程控管、SOP 流程優化與預算管理，能在多工高壓節奏下確保專案如期落地。
+            </p>
+          </div>
+          <div class="bg-surface rounded-2xl border border-hairline p-6 shadow-xs">
+            <span class="font-display text-2xl font-semibold text-terracotta">02</span>
+            <h3 class="font-serifTC text-lg font-semibold text-ink mt-2">跨產業內容敘事</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              能快速切入教育、農食、空間設計、社會創新、3C 與保養品等多元語境，撰寫兼具溫度與轉換力的文案與新聞稿。
+            </p>
+          </div>
+          <div class="bg-surface rounded-2xl border border-hairline p-6 shadow-xs">
+            <span class="font-display text-2xl font-semibold text-terracotta">03</span>
+            <h3 class="font-serifTC text-lg font-semibold text-ink mt-2">視覺與影音實戰整合</h3>
+            <p class="mt-2 text-sm text-muted leading-relaxed">
+              具備設計學士美感基礎，能獨立完成低廣告感 Banner、活動視覺、短影音腳本、現場側錄剪輯與旁白配音。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PORTFOLIO SECTION (NO COMPANY FILTER ROW; SKILL FILTER ONLY) ==================== -->
+    <section id="portfolio" class="py-16 sm:py-24 px-5 sm:px-8 border-t border-hairline bg-surface/60">
+      <div class="max-w-6xl mx-auto">
+        <!-- Section Heading -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 reveal">
+          <div>
+            <p class="font-display italic text-lg text-terracotta tracking-wide">Selected Works</p>
+            <h2 class="font-serifTC text-3xl sm:text-4xl font-semibold text-ink mt-1">精選專案作品集</h2>
+            <p class="text-sm sm:text-base text-muted mt-2">依服務公司獨立分段呈現，點擊任一卡片可查看完整專案細節，並可即時上傳與拖曳調整專案圖片。</p>
+          </div>
+          <div id="filterStats" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-paper border border-hairline text-xs sm:text-sm font-medium text-ink shrink-0 self-start md:self-auto">
+            <span class="w-2 h-2 rounded-full bg-sage"></span>
+            <span>顯示 7 個單位・共 17 件作品</span>
+          </div>
+        </div>
+
+        <!-- Single-Row Skill Filter Toolbar (NO Company Filter Row) -->
+        <div class="bg-paper rounded-2xl border border-hairline p-4 sm:p-5 mb-10 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+            <span class="text-xs font-semibold tracking-wider uppercase text-muted shrink-0">依專業技能篩選</span>
+            <div id="skillFilterRow" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5">
+              <!-- Skill pills rendered by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 Independent Company Chapters -->
+        <div id="portfolioSectionsContainer" class="space-y-14"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. EXPERIENCE, EDUCATION & SKILLS ==================== -->
+    <section id="resume" class="py-16 sm:py-24 px-5 sm:px-8 border-t border-hairline">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div>
+            <p class="font-display italic text-lg text-terracotta tracking-wide">Experience &amp; Skills</p>
+            <h2 class="font-serifTC text-3xl sm:text-4xl font-semibold text-ink mt-1">經歷、學歷與技能</h2>
+          </div>
+
+          <div class="inline-flex flex-wrap p-1.5 rounded-2xl sm:rounded-full bg-stoneBg border border-hairline self-start md:self-auto" role="tablist">
+            <button type="button" data-tab="work" class="resume-tab px-4 sm:px-5 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-medium transition-all bg-surface text-ink shadow-xs">
+              工作經歷（8 段）
+            </button>
+            <button type="button" data-tab="edu" class="resume-tab px-4 sm:px-5 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-medium transition-all text-muted hover:text-ink">
+              學歷與在校經歷
+            </button>
+            <button type="button" data-tab="skills" class="resume-tab px-4 sm:px-5 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-medium transition-all text-muted hover:text-ink">
+              工具技能與證照
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 1: WORK EXPERIENCE TIMELINE -->
+        <div id="tab-work" class="resume-panel reveal">
+          <div class="relative border-l border-hairline ml-3 sm:ml-4 pl-6 sm:pl-10 space-y-5">
+            <div class="relative bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs">
+              <span class="absolute -left-[31px] sm:-left-[47px] top-6 w-3.5 h-3.5 rounded-full bg-terracotta ring-4 ring-paper"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-terracottaDark bg-terracottaTint px-3 py-1 rounded-full">2025/09 – 至今</span>
+                <span class="text-xs text-muted">正職</span>
+              </div>
+              <h3 class="font-serifTC text-lg font-semibold text-ink mt-2.5">逗點國際教育事業股份有限公司｜產品研發課長</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">統籌教育產品從需求到落地之全流程研發，涵蓋史萊姆 STEAM 科學手作課程、寒暑假多日型主題營隊、教案與材料包標準化設計，並建立導師執行 SOP 與現場控場機制。</p>
+            </div>
+
+            <div class="relative bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs">
+              <span class="absolute -left-[31px] sm:-left-[47px] top-6 w-3.5 h-3.5 rounded-full bg-hairline ring-4 ring-paper"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-3 py-1 rounded-full">2024/12 – 2025/07</span>
+                <span class="text-xs text-muted">正職</span>
+              </div>
+              <h3 class="font-serifTC text-lg font-semibold text-ink mt-2.5">洺鈞畜產科技股份有限公司｜專案經理</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">負責政府計畫案（地方型 SBIR）、品牌行銷與跨部門專案執行，協助公司榮獲「尤努斯獎」、「綠色願景獎」肯定；統籌 2025 臺北國際食品展、民視三檔節目錄製與官網／社群／官方 LINE 經營。</p>
+            </div>
+
+            <div class="relative bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs">
+              <span class="absolute -left-[31px] sm:-left-[47px] top-6 w-3.5 h-3.5 rounded-full bg-hairline ring-4 ring-paper"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-3 py-1 rounded-full">2024/04 – 2024/11</span>
+                <span class="text-xs text-muted">正職</span>
+              </div>
+              <h3 class="font-serifTC text-lg font-semibold text-ink mt-2.5">優德室內設計｜行銷企劃 / 影片剪輯</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">主導公司官網維護、IG/FB 社群內容經營與年度行銷規劃，統籌品牌年刊集、桌曆與文宣設計；獨立完成短影音 Reels 腳本、側錄與剪輯。</p>
+            </div>
+
+            <div class="relative bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs">
+              <span class="absolute -left-[31px] sm:-left-[47px] top-6 w-3.5 h-3.5 rounded-full bg-hairline ring-4 ring-paper"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-3 py-1 rounded-full">2023/05 – 2024/03</span>
+                <span class="text-xs text-muted">正職</span>
+              </div>
+              <h3 class="font-serifTC text-lg font-semibold text-ink mt-2.5">炙星股份有限公司｜標案履約專員 / 營運專員</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">負責桃園市政府社會企業中心標案履約，擔任「社趣永續日」總召並籌辦 7 場創業講座與 14 場社企手作活動；協助公司內部優化 SOP 與跨部門協作機制。</p>
+            </div>
+
+            <div class="relative bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs">
+              <span class="absolute -left-[31px] sm:-left-[47px] top-6 w-3.5 h-3.5 rounded-full bg-hairline ring-4 ring-paper"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-3 py-1 rounded-full">2021/12 – 2023/05</span>
+                <span class="text-xs text-muted">正職</span>
+              </div>
+              <h3 class="font-serifTC text-lg font-semibold text-ink mt-2.5">翊棨股份有限公司｜產品企劃專員</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">參與 YOMIX、WORKFIX、FAMMIX、ASKMii 等品牌 3C 新品從開發到上市全流程，包含競品分析、包裝與文宣視覺溝通、新品影片腳本追蹤與 MOMO 上架。</p>
+            </div>
+
+            <div class="relative bg-surface rounded-2xl border border-hairline p-5 sm:p-6 shadow-xs">
+              <span class="absolute -left-[31px] sm:-left-[47px] top-6 w-3.5 h-3.5 rounded-full bg-hairline ring-4 ring-paper"></span>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-3 py-1 rounded-full">2021/06 – 2021/12</span>
+                <span class="text-xs text-muted">兼職</span>
+              </div>
+              <h3 class="font-serifTC text-lg font-semibold text-ink mt-2.5">亞星通股份有限公司｜行銷企劃助理</h3>
+              <p class="mt-2 text-sm text-muted leading-relaxed">協助日系保養品牌（OZIO 歐姬兒、BELTA、SNOVA）低廣告感 Banner 設計、分眾導購文案、部落格長文與 Canva 短影音製作。</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="relative bg-surface rounded-2xl border border-hairline p-5 shadow-xs">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-2.5 py-0.5 rounded-full">2020/03 – 2021/05｜兼職</span>
+                <h3 class="font-serifTC text-base font-semibold text-ink mt-2">香港世界健身平鎮店｜客服人員</h3>
+                <p class="mt-1.5 text-xs sm:text-sm text-muted leading-relaxed">負責顧客接待、課程諮詢與帳務處理，培養第一線溝通、需求理解與即時應變能力。</p>
+              </div>
+              <div class="relative bg-surface rounded-2xl border border-hairline p-5 shadow-xs">
+                <span class="text-xs font-semibold text-muted bg-stoneBg px-2.5 py-0.5 rounded-full">2018/05 – 2020/10｜兼職</span>
+                <h3 class="font-serifTC text-base font-semibold text-ink mt-2">屈臣氏 中原店｜門市人員</h3>
+                <p class="mt-1.5 text-xs sm:text-sm text-muted leading-relaxed">累積銷售與顧客服務實戰，建立跨部門協作觀念與商品陳列美感。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: EDUCATION & CAMPUS EXPERIENCE -->
+        <div id="tab-edu" class="resume-panel hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="bg-surface rounded-2xl border border-hairline p-6 sm:p-8 space-y-6">
+              <h3 class="font-serifTC text-xl font-semibold text-ink flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-terracotta"></span> 學歷背景
+              </h3>
+              <div class="space-y-5">
+                <div class="pb-5 border-b border-hairline">
+                  <p class="text-xs font-semibold text-terracotta">2017 – 2021</p>
+                  <h4 class="text-base font-semibold text-ink mt-1">中原大學｜設計學士原住民專班（畢業）</h4>
+                  <p class="text-sm text-muted mt-1.5 leading-relaxed">培養視覺與空間設計美感、文化敘事與跨領域整合力；在校期間曾任班級代表、畢業代表與大型活動總召。</p>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold text-terracotta">2014 – 2017</p>
+                  <h4 class="text-base font-semibold text-ink mt-1">啟英高中｜應用外語科日文組（畢業）</h4>
+                  <p class="text-sm text-muted mt-1.5 leading-relaxed">主修日文，培養外語基礎與跨文化溝通能力。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-surface rounded-2xl border border-hairline p-6 sm:p-8 space-y-6">
+              <h3 class="font-serifTC text-xl font-semibold text-ink flex items-center gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-sage"></span> 在校經歷與實習
+              </h3>
+              <ul class="space-y-4 text-sm">
+                <li class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-3.5 border-b border-hairline/70">
+                  <span class="font-medium text-ink">中原大學原住民族學生資源中心｜兼職行政協助</span>
+                  <span class="text-xs text-muted shrink-0">2018/09 – 2021/06</span>
+                </li>
+                <li class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-3.5 border-b border-hairline/70">
+                  <span class="font-medium text-ink">南京青年台灣創業學院｜活動企劃實習生</span>
+                  <span class="text-xs text-muted shrink-0">2019/07 – 2019/08</span>
+                </li>
+                <li class="flex flex-col sm:flex-row sm:justify-between gap-1 pb-3.5 border-b border-hairline/70">
+                  <span class="font-medium text-ink">海峽兩岸青年節 第13屆兩岸青年聯歡節｜表演嘉賓</span>
+                  <span class="text-xs text-muted shrink-0">2018/08</span>
+                </li>
+                <li class="flex flex-col sm:flex-row sm:justify-between gap-1">
+                  <span class="font-medium text-ink">中原大學設計學士原住民專班｜「豆祭」活動總召</span>
+                  <span class="text-xs text-muted shrink-0">2018/03 – 2018/05</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: SKILLS, TOOLS & CERTIFICATES -->
+        <div id="tab-skills" class="resume-panel hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div class="bg-surface rounded-2xl border border-hairline p-6">
+              <h3 class="font-serifTC text-lg font-semibold text-ink mb-4">核心專長</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">專案執行</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">產品企劃</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">行銷企劃</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">活動企劃</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">影片剪輯</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">文案撰寫</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-terracottaTint text-terracottaDark text-xs sm:text-sm font-medium">美編排版</span>
+              </div>
+            </div>
+
+            <div class="bg-surface rounded-2xl border border-hairline p-6">
+              <h3 class="font-serifTC text-lg font-semibold text-ink mb-4">軟體工具與平台</h3>
+              <div class="grid grid-cols-2 gap-2 text-xs sm:text-sm">
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">Canva</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">Illustrator (Ai)</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">Photoshop (Ps)</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">Notion</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">SHOPLINE</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">CapCut</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">Word</div>
+                <div class="px-3 py-2 rounded-xl bg-paper border border-hairline font-medium text-ink">PowerPoint</div>
+              </div>
+            </div>
+
+            <div class="bg-surface rounded-2xl border border-hairline p-6">
+              <h3 class="font-serifTC text-lg font-semibold text-ink mb-4">專業證照</h3>
+              <ul class="space-y-3 text-sm text-ink">
+                <li class="flex items-center gap-3 p-2.5 rounded-xl bg-paper border border-hairline">
+                  <span class="w-7 h-7 rounded-lg bg-sageTint text-sage flex items-center justify-center text-xs font-bold">JP</span>
+                  <span>JLPT 日語檢定 N5</span>
+                </li>
+                <li class="flex items-center gap-3 p-2.5 rounded-xl bg-paper border border-hairline">
+                  <span class="w-7 h-7 rounded-lg bg-sageTint text-sage flex items-center justify-center text-xs font-bold">IT</span>
+                  <span>電腦軟體應用 乙級 / 丙級</span>
+                </li>
+                <li class="flex items-center gap-3 p-2.5 rounded-xl bg-paper border border-hairline">
+                  <span class="w-7 h-7 rounded-lg bg-sageTint text-sage flex items-center justify-center text-xs font-bold">LA</span>
+                  <span>原住民族語言認證 中級 / 初級</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. FREELANCE SERVICES & WORKFLOW ==================== -->
+    <section id="services" class="py-16 sm:py-24 px-5 sm:px-8 border-t border-hairline bg-surface/60">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 reveal">
+          <div>
+            <p class="font-display italic text-lg text-terracotta tracking-wide">Services &amp; Freelance</p>
+            <h2 class="font-serifTC text-3xl sm:text-4xl font-semibold text-ink mt-1">接案服務與合作流程</h2>
+          </div>
+          <p class="text-sm sm:text-base text-muted max-w-md">
+            提供品牌主與企業靈活的專案外包與長期協作，從策略規劃、內容製作到現場落地一次到位。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+          <div class="bg-surface rounded-2xl border border-hairline p-7 hover:shadow-cardHover hover:border-terracotta/40 transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-terracottaTint text-terracottaDark text-xs font-medium">Service 01</span>
+              <span class="text-xs text-sage font-medium">品牌主 / 電商 / 設計公司</span>
+            </div>
+            <h3 class="font-serifTC text-xl font-semibold text-ink">品牌社群代操與文案</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              協助品牌建立具溫度與轉換力的文字聲量，涵蓋 FB / IG / 官方 LINE 經營、情境式導購文案、部落格長文與媒體新聞稿撰寫。
+            </p>
+          </div>
+
+          <div class="bg-surface rounded-2xl border border-hairline p-7 hover:shadow-cardHover hover:border-terracotta/40 transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-terracottaTint text-terracottaDark text-xs font-medium">Service 02</span>
+              <span class="text-xs text-sage font-medium">消費品牌 / 空間設計 / 3C</span>
+            </div>
+            <h3 class="font-serifTC text-xl font-semibold text-ink">短影音企劃與剪輯</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              從腳本構思、現場側錄、剪輯節奏到旁白配音皆可獨立製作，打造符合品牌調性的 IG Reels、新品開箱與形象短片。
+            </p>
+          </div>
+
+          <div class="bg-surface rounded-2xl border border-hairline p-7 hover:shadow-cardHover hover:border-terracotta/40 transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-terracottaTint text-terracottaDark text-xs font-medium">Service 03</span>
+              <span class="text-xs text-sage font-medium">公部門 / 企業 / 品牌展會</span>
+            </div>
+            <h3 class="font-serifTC text-xl font-semibold text-ink">活動／展覽／工作坊統籌</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              負責從概念提案、廠商聯繫、場地動線到現場控場的全流程執行，具備國際食品展、大型市集與 21+ 場講座手作實績。
+            </p>
+          </div>
+
+          <div class="bg-surface rounded-2xl border border-hairline p-7 hover:shadow-cardHover hover:border-terracotta/40 transition-all">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-terracottaTint text-terracottaDark text-xs font-medium">Service 04</span>
+              <span class="text-xs text-sage font-medium">教育機構 / 電商新品</span>
+            </div>
+            <h3 class="font-serifTC text-xl font-semibold text-ink">視覺美編與課程產品企劃</h3>
+            <p class="mt-2.5 text-sm text-muted leading-relaxed">
+              提供低廣告感 Banner、活動海報、年刊桌曆美編，以及 STEAM 科學手作課程、主題營隊與 3C 新品上市企劃。
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 bg-stoneBg rounded-2xl border border-hairline p-6 sm:p-8 reveal">
+          <p class="text-xs font-semibold tracking-widest uppercase text-terracotta mb-5">Collaboration Process｜合作流程</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="flex items-start gap-3.5">
+              <span class="font-display text-2xl font-semibold text-terracotta leading-none">01</span>
+              <div>
+                <h4 class="text-sm font-semibold text-ink">需求對焦</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">釐清品牌調性、受眾目標、預期成效與時程</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <span class="font-display text-2xl font-semibold text-terracotta leading-none">02</span>
+              <div>
+                <h4 class="text-sm font-semibold text-ink">提案報價</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">提供企劃方向、交付項目明細與透明報價</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <span class="font-display text-2xl font-semibold text-terracotta leading-none">03</span>
+              <div>
+                <h4 class="text-sm font-semibold text-ink">執行與階段確認</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">依排程推進製作，期中校對確保方向精準</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <span class="font-display text-2xl font-semibold text-terracotta leading-none">04</span>
+              <div>
+                <h4 class="text-sm font-semibold text-ink">結案交付與優化</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">完整交付檔案並提供後續數據優化建議</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT & COLLABORATION ==================== -->
+    <section id="contact" class="py-16 sm:py-24 px-5 sm:px-8 border-t border-hairline">
+      <div class="max-w-6xl mx-auto">
+        <div class="bg-stoneBg rounded-3xl border border-hairline p-7 sm:p-12 shadow-soft reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+            <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+              <div class="space-y-4">
+                <p class="font-display italic text-xl text-terracotta">Let's Work Together</p>
+                <h2 class="font-serifTC text-3xl sm:text-4xl font-semibold text-ink leading-snug">
+                  聯絡與合作洽談
+                </h2>
+                <p class="text-sm sm:text-[15px] text-muted leading-relaxed">
+                  歡迎正職面試邀約、商業接案外包、活動展覽統籌或課程研發合作，點擊右側即可快速整理洽談信件。
+                </p>
+              </div>
+
+              <div class="space-y-3">
+                <div class="bg-surface rounded-2xl border border-hairline p-4 flex items-center justify-between gap-3">
+                  <div>
+                    <p class="text-[11px] uppercase tracking-wider text-muted">Phone</p>
+                    <p class="text-sm sm:text-base font-medium text-ink">0989-057-385</p>
+                  </div>
+                  <button type="button" onclick="copyText('0989057385', '已複製聯絡電話')"
+                    class="shrink-0 px-3.5 py-1.5 rounded-full bg-paper border border-hairline hover:bg-terracotta hover:text-white hover:border-terracotta text-xs font-medium text-ink transition-colors">
+                    一鍵複製
+                  </button>
+                </div>
+
+                <div class="bg-surface rounded-2xl border border-hairline p-4 flex items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <p class="text-[11px] uppercase tracking-wider text-muted">Email</p>
+                    <a href="mailto:tina55635v90@gmail.com" class="text-sm sm:text-base font-medium text-ink hover:text-terracotta truncate block transition-colors">
+                      tina55635v90@gmail.com
+                    </a>
+                  </div>
+                  <button type="button" onclick="copyText('tina55635v90@gmail.com', '已複製 Email 信箱')"
+                    class="shrink-0 px-3.5 py-1.5 rounded-full bg-paper border border-hairline hover:bg-terracotta hover:text-white hover:border-terracotta text-xs font-medium text-ink transition-colors">
+                    一鍵複製
+                  </button>
+                </div>
+
+                <div class="bg-surface rounded-2xl border border-hairline p-4">
+                  <p class="text-[11px] uppercase tracking-wider text-muted">Location</p>
+                  <p class="text-sm sm:text-base font-medium text-ink mt-0.5">桃園市中壢區（支援遠端與跨縣市合作）</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-surface rounded-2xl border border-hairline p-6 sm:p-8 shadow-xs">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <span class="text-sm font-semibold text-ink">快速信件產生器</span>
+                <div class="inline-flex p-1 rounded-full bg-stoneBg border border-hairline">
+                  <button type="button" id="modeFreelance" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-terracotta text-white transition-all">
+                    接案詢價
+                  </button>
+                  <button type="button" id="modeInterview" class="px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium text-muted hover:text-ink transition-all">
+                    面試邀約
+                  </button>
+                </div>
+              </div>
+
+              <form id="inquiryForm" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="senderName" class="block text-xs font-medium text-muted mb-1.5">您的姓名 / 稱呼 *</label>
+                    <input id="senderName" type="text" required placeholder="例如：林小姐 / 王先生"
+                      class="w-full px-4 py-2.5 rounded-xl bg-paper border border-hairline text-sm text-ink focus:outline-none focus:border-terracotta" />
+                  </div>
+                  <div>
+                    <label for="senderOrg" class="block text-xs font-medium text-muted mb-1.5">公司或品牌名稱</label>
+                    <input id="senderOrg" type="text" placeholder="例如：OO 品牌 / 企業"
+                      class="w-full px-4 py-2.5 rounded-xl bg-paper border border-hairline text-sm text-ink focus:outline-none focus:border-terracotta" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="senderContact" class="block text-xs font-medium text-muted mb-1.5">聯絡方式 (Email / 電話 / LINE) *</label>
+                  <input id="senderContact" type="text" required placeholder="方便回覆您的聯絡方式"
+                    class="w-full px-4 py-2.5 rounded-xl bg-paper border border-hairline text-sm text-ink focus:outline-none focus:border-terracotta" />
+                </div>
+
+                <div>
+                  <span class="block text-xs font-medium text-muted mb-2">需求項目（可複選）</span>
+                  <div id="quickChipsContainer" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <div>
+                  <label for="senderMessage" class="block text-xs font-medium text-muted mb-1.5">需求或職務說明 *</label>
+                  <textarea id="senderMessage" rows="3" required placeholder="簡述專案時程、合作方向，或正職職缺與面試時間..."
+                    class="w-full px-4 py-2.5 rounded-xl bg-paper border border-hairline text-sm text-ink focus:outline-none focus:border-terracotta resize-none"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                  <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-terracotta text-white text-sm font-medium hover:bg-terracottaDark transition-colors">
+                    <span>開啟郵件軟體寄送</span>
+                  </button>
+                  <button type="button" id="copyInquiryBtn" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-paper border border-hairline text-ink text-sm font-medium hover:border-terracotta hover:text-terracotta transition-colors">
+                    <span>複製邀請內容</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-hairline py-8 px-5 sm:px-8 bg-paper pb-24 sm:pb-12">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-muted">
+      <p>© 2026 Yu Hsuan CHEN (Tina). All rights reserved.</p>
+      <a href="#top" class="hover:text-terracotta transition-colors font-medium">回到頂部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING STUDIO TOOLBAR (BOTTOM RIGHT) ==================== -->
+  <div id="floatingToolbar" class="fixed bottom-5 right-5 z-40 flex items-center gap-2 p-1.5 rounded-full bg-surface/95 backdrop-blur-md border border-hairline shadow-xl">
+    <button type="button" id="toggleModeBtn"
+      class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-medium bg-stoneBg text-ink hover:bg-terracottaTint hover:text-terracottaDark transition-colors">
+      <span id="modeDot" class="w-2 h-2 rounded-full bg-terracotta"></span>
+      <span id="toggleModeLabel">訪客預覽模式</span>
+    </button>
+    <button type="button" id="exportHtmlBtn"
+      class="edit-only inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-medium bg-ink text-white hover:bg-terracotta transition-colors">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+      </svg>
+      <span>下載含圖網頁檔</span>
+    </button>
+  </div>
+
+  <!-- ==================== HERO PORTRAIT IMAGE ADJUSTER MODAL ==================== -->
+  <div id="heroAdjustModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
+    <div id="heroAdjustBackdrop" class="absolute inset-0 bg-ink/55 backdrop-blur-xs"></div>
+    <div class="relative w-full max-w-2xl max-h-[92vh] bg-paper rounded-3xl border border-hairline shadow-2xl overflow-hidden flex flex-col z-10">
+      <div class="px-6 py-4 bg-surface border-b border-hairline flex items-center justify-between">
+        <div>
+          <h3 class="font-serifTC text-lg font-semibold text-ink">調整個人形象照構圖</h3>
+          <p class="text-xs text-muted mt-0.5">直接按住圖片拖曳位置，或使用右側滑桿微調</p>
+        </div>
+        <button id="closeHeroAdjustBtn" type="button" aria-label="關閉視窗" class="p-2 rounded-full hover:bg-stoneBg text-muted hover:text-ink">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="overflow-y-auto p-6 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <!-- Live Oval Preview -->
+        <div class="md:col-span-5 flex flex-col items-center">
+          <div class="p-2.5 rounded-[140px] border border-ink/20 bg-surface shadow-soft w-52 sm:w-56">
+            <div id="heroAdjustPanArea" class="pan-surface can-pan show-grid relative w-full aspect-[3/4] rounded-[130px] overflow-hidden bg-stoneBg border border-hairline">
+              <img id="heroAdjustPreviewImg" src="" alt="形象照預覽" class="w-full h-full pointer-events-none select-none" />
+              <!-- Rule of Thirds Grid -->
+              <div class="thirds-grid absolute inset-0">
+                <div class="absolute left-1/3 top-0 bottom-0 w-px bg-white/60 shadow-xs"></div>
+                <div class="absolute left-2/3 top-0 bottom-0 w-px bg-white/60 shadow-xs"></div>
+                <div class="absolute top-1/3 left-0 right-0 h-px bg-white/60 shadow-xs"></div>
+                <div class="absolute top-2/3 left-0 right-0 h-px bg-white/60 shadow-xs"></div>
+              </div>
+              <div class="absolute bottom-3 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-ink/60 text-white text-[10px] pointer-events-none whitespace-nowrap">
+                拖曳可調整位置
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls Panel -->
+        <div class="md:col-span-7 space-y-4">
+          <!-- Zoom -->
+          <div class="bg-surface rounded-2xl border border-hairline p-4 space-y-3">
+            <div class="flex items-center justify-between text-xs font-medium">
+              <span class="text-ink">縮放倍率 (Zoom)</span>
+              <span id="heroZoomVal" class="text-terracotta font-semibold">100%</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <button type="button" id="heroZoomOutBtn" class="w-7 h-7 rounded-full bg-paper border border-hairline text-ink hover:border-terracotta flex items-center justify-center text-sm font-bold">－</button>
+              <input id="heroZoomSlider" type="range" min="50" max="250" step="1" value="100" class="editorial-slider flex-1" />
+              <button type="button" id="heroZoomInBtn" class="w-7 h-7 rounded-full bg-paper border border-hairline text-ink hover:border-terracotta flex items-center justify-center text-sm font-bold">＋</button>
+            </div>
+
+            <!-- X / Y Position -->
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div>
+                <div class="flex justify-between text-[11px] text-muted mb-1">
+                  <span>水平位置 X</span><span id="heroXVal">0%</span>
+                </div>
+                <input id="heroXSlider" type="range" min="-50" max="50" step="1" value="0" class="editorial-slider w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between text-[11px] text-muted mb-1">
+                  <span>垂直位置 Y</span><span id="heroYVal">0%</span>
+                </div>
+                <input id="heroYSlider" type="range" min="-50" max="50" step="1" value="0" class="editorial-slider w-full" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Fit Mode & Rotate -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="inline-flex p-1 rounded-full bg-stoneBg border border-hairline text-xs">
+              <button type="button" id="heroFitCoverBtn" class="px-3 py-1 rounded-full font-medium bg-surface text-ink shadow-xs">填滿裁切</button>
+              <button type="button" id="heroFitContainBtn" class="px-3 py-1 rounded-full font-medium text-muted">完整顯示</button>
+            </div>
+            <button type="button" id="heroRotateBtn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs font-medium text-ink hover:border-terracotta">
+              <span>↻ 向右旋轉 90°</span>
+            </button>
+          </div>
+
+          <!-- Quick Utility Buttons -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <button type="button" id="heroResetBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs text-muted hover:text-ink">一鍵重置</button>
+            <button type="button" id="heroReplaceBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs text-ink hover:border-terracotta">更換照片</button>
+            <button type="button" id="heroRemoveBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs text-red-600 hover:bg-red-50">移除照片</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-4 bg-surface border-t border-hairline flex items-center justify-end gap-3">
+        <button type="button" id="cancelHeroAdjustBtn" class="px-5 py-2 rounded-full bg-paper border border-hairline text-xs sm:text-sm font-medium text-muted hover:text-ink">取消</button>
+        <button type="button" id="applyHeroAdjustBtn" class="px-6 py-2 rounded-full bg-terracotta text-white text-xs sm:text-sm font-medium hover:bg-terracottaDark shadow-xs">套用調整</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PROJECT DETAIL & IMAGE ADJUSTER MODAL ==================== -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6">
+    <div id="modalBackdrop" class="absolute inset-0 bg-ink/55 backdrop-blur-xs"></div>
+
+    <div class="relative w-full max-w-3xl max-h-[92vh] bg-paper rounded-3xl border border-hairline shadow-2xl overflow-hidden flex flex-col z-10">
+      <!-- Modal Top Header -->
+      <div class="px-6 py-4 bg-surface border-b border-hairline flex items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-2 min-w-0">
+          <span id="modalCompanyBadge" class="px-3 py-1 rounded-full bg-terracottaTint text-terracottaDark text-xs font-semibold truncate"></span>
+          <span id="modalTenure" class="text-xs text-muted"></span>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="關閉視窗" class="p-2 rounded-full hover:bg-stoneBg text-muted hover:text-ink transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Scrollable Body -->
+      <div class="overflow-y-auto p-6 sm:p-8 space-y-6">
+        <div>
+          <p id="modalRole" class="text-xs sm:text-sm font-medium text-sage mb-1.5"></p>
+          <h3 id="modalTitle" class="font-serifTC text-2xl sm:text-3xl font-semibold text-ink leading-snug"></h3>
+          <div id="modalSkills" class="mt-3 flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Unified 16:10 Visual Preview Box (100% WYSIWYG with Card Cover) -->
+        <div class="space-y-3">
+          <div id="modalVisualBox" class="pan-surface relative w-full aspect-[16/10] rounded-2xl border border-hairline overflow-hidden bg-stoneBg flex items-center justify-center">
+            <!-- Rendered dynamically -->
+          </div>
+
+          <!-- Action Bar (edit-only) -->
+          <div class="edit-only flex flex-wrap items-center justify-between gap-2">
+            <span id="modalImageHint" class="text-[11px] text-muted">上傳圖片後可直接在圖上拖曳構圖，並與首頁卡片 100% 同步</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" id="modalToggleAdjustBtn" class="hidden px-3.5 py-1.5 rounded-full bg-terracottaTint border border-terracotta/30 text-xs font-medium text-terracottaDark hover:bg-terracotta hover:text-white transition-colors">
+                調整圖片構圖
+              </button>
+              <button type="button" id="modalUploadBtn" class="px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs font-medium text-ink hover:border-terracotta hover:text-terracotta transition-colors">
+                上傳此專案圖片
+              </button>
+            </div>
+            <input id="modalImageInput" type="file" accept="image/*" class="hidden" />
+          </div>
+
+          <!-- Collapsible Project Image Adjuster Panel (edit-only) -->
+          <div id="projAdjustPanel" class="edit-only hidden bg-surface rounded-2xl border border-terracotta/30 p-4 sm:p-5 space-y-4 shadow-xs">
+            <div class="flex items-center justify-between border-b border-hairline pb-2.5">
+              <span class="text-xs font-semibold text-ink">圖片構圖微調（可直接按住上方圖片拖曳）</span>
+              <span id="projZoomVal" class="text-xs font-semibold text-terracotta">100%</span>
+            </div>
+
+            <!-- Zoom Slider -->
+            <div class="flex items-center gap-2.5">
+              <span class="text-[11px] text-muted w-12 shrink-0">縮放</span>
+              <button type="button" id="projZoomOutBtn" class="w-7 h-7 rounded-full bg-paper border border-hairline text-ink hover:border-terracotta flex items-center justify-center text-sm font-bold">－</button>
+              <input id="projZoomSlider" type="range" min="50" max="250" step="1" value="100" class="editorial-slider flex-1" />
+              <button type="button" id="projZoomInBtn" class="w-7 h-7 rounded-full bg-paper border border-hairline text-ink hover:border-terracotta flex items-center justify-center text-sm font-bold">＋</button>
+            </div>
+
+            <!-- X / Y Position Sliders -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <div class="flex justify-between text-[11px] text-muted mb-1">
+                  <span>水平位移 X</span><span id="projXVal">0%</span>
+                </div>
+                <input id="projXSlider" type="range" min="-50" max="50" step="1" value="0" class="editorial-slider w-full" />
+              </div>
+              <div>
+                <div class="flex justify-between text-[11px] text-muted mb-1">
+                  <span>垂直位移 Y</span><span id="projYVal">0%</span>
+                </div>
+                <input id="projYSlider" type="range" min="-50" max="50" step="1" value="0" class="editorial-slider w-full" />
+              </div>
+            </div>
+
+            <!-- Fit Mode, Rotate & Actions -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-hairline/70">
+              <div class="flex flex-wrap items-center gap-2">
+                <div class="inline-flex p-1 rounded-full bg-stoneBg border border-hairline text-xs">
+                  <button type="button" id="projFitCoverBtn" class="px-3 py-1 rounded-full font-medium bg-surface text-ink shadow-xs">填滿裁切</button>
+                  <button type="button" id="projFitContainBtn" class="px-3 py-1 rounded-full font-medium text-muted">完整顯示</button>
+                </div>
+                <button type="button" id="projRotateBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs font-medium text-ink hover:border-terracotta">
+                  ↻ 旋轉 90°
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <button type="button" id="projResetBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs text-muted hover:text-ink">置中重置</button>
+                <button type="button" id="projReplaceBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs text-ink hover:border-terracotta">更換圖片</button>
+                <button type="button" id="projRemoveBtn" class="px-3 py-1.5 rounded-full bg-paper border border-hairline text-xs text-red-600 hover:bg-red-50">移除圖片</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Two-Column Details -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-surface rounded-2xl border border-hairline p-5">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-terracotta mb-2.5">負責項目</h4>
+            <ul id="modalResponsibilities" class="text-sm text-muted space-y-1.5 list-disc list-inside leading-relaxed"></ul>
+          </div>
+          <div class="bg-surface rounded-2xl border border-hairline p-5">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-sage mb-2.5">專案策略與亮點成果</h4>
+            <p id="modalDetails" class="text-sm text-ink/90 leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-ink text-white text-sm font-medium shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-3 whitespace-nowrap">
+    提示訊息
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // ==================== 1. PORTFOLIO DATA (7 COMPANIES, 17 PROJECTS) ====================
+    const companiesData = [
+      {
+        id: 'comma',
+        number: '01',
+        shortName: '逗點國際教育',
+        name: '逗點國際教育事業股份有限公司',
+        brandTag: '教育產品與營隊研發',
+        role: '產品研發課長',
+        period: '2025/09 - 至今',
+        coreDuty: '專注於教育產品從需求到落地的全流程研發、標準化教材與現場教學總控。',
+        palette: { bg: 'from-[#F4EBE3] to-[#E9D9CA]', badge: 'bg-terracottaTint text-terracottaDark' },
+        projects: [
+          {
+            id: 1,
+            title: '史萊姆科學手作課程研發與教學',
+            skills: ['教育產品研發', '活動／節目策劃'],
+            keyword: 'STEAM × 感官探索',
+            summary: '以「感官探索與 STEAM 教育」為核心，獨立完成課程設計、教案編撰、材料包標準化與現場授課。',
+            responsibilities: [
+              '課程架構研發與分齡教案編撰',
+              '材料包規格與教材標準化設計',
+              '課堂教學與現場氛圍掌控',
+              '活動宣傳與整體執行籌劃'
+            ],
+            details: '打破傳統科學理論生硬框架，讓孩子在揉、拉、混、捏的感官探索中直觀理解物質變化，並藉由開放式色彩配件創作培養美感、專注力與創造力，實現「寓教於樂、啟發思維」的教育產品價值。'
+          },
+          {
+            id: 2,
+            title: '寒暑假主題營隊課程研發與現場總控',
+            skills: ['教育產品研發', '活動／節目策劃'],
+            keyword: '素養課綱 × 遊戲化營隊',
+            summary: '統籌多日型主題營隊研發，從跨領域素養課綱轉譯、遊戲化挑戰機制設計到導師 SOP 與現場總控。',
+            responsibilities: [
+              '小學階段學習心理與市場需求分析',
+              '跨領域素養課綱轉譯與遊戲化任務設計',
+              '導師執行 SOP 制定與營隊動線統籌',
+              '現場主講授課與安全節奏總控'
+            ],
+            details: '前端聚焦市場學習痛點，結合遊戲化任務與實作情境設計教案與營隊動線，制定完整導師執行 SOP 確保教學品質穩定複製；現場擔任主講與總控，引導學員自主探索、團隊協作與自信表達。'
+          }
+        ]
+      },
+      {
+        id: 'mingjun',
+        number: '02',
+        shortName: '洺鈞畜產科技｜職人雞',
+        name: '洺鈞畜產科技股份有限公司｜職人雞',
+        brandTag: '無抗養殖永續農食品牌',
+        role: '專案經理',
+        period: '2024/12 - 2025/07',
+        coreDuty: '負責政府計畫案、國際展會與電視節目統籌、品牌社群經營與永續獎項推進。',
+        palette: { bg: 'from-[#EFECE6] to-[#E2DACD]', badge: 'bg-sageTint text-sage' },
+        projects: [
+          {
+            id: 3,
+            title: '2025 Food Taipei 臺北國際食品展專案統籌',
+            skills: ['活動／節目策劃', '美編設計'],
+            keyword: 'Food Taipei 2025｜SBIR 獲獎',
+            summary: '全程統籌亞洲指標食品展參展事宜，並協助執行地方型 SBIR 計畫，榮獲尤努斯獎與綠色願景獎肯定。',
+            responsibilities: [
+              '參展策略規劃、展位 X0030 視覺對接與預算控管',
+              '跨部門協調、供應商管理與展期現場執行',
+              '協助執行地方型 SBIR 政府計畫與永續獎項申請'
+            ],
+            details: '負責 2025 臺北國際食品展全流程統籌，向國際買家展示「職人雞」無抗黑羽土雞、滷蛋白君與滴雞精核心產品；任職期間協助執行地方型 SBIR 計畫並榮獲「尤努斯獎」、「綠色願景獎」雙重肯定。'
+          },
+          {
+            id: 4,
+            title: '民視三檔節目錄製與媒體新聞稿操作',
+            skills: ['活動／節目策劃', '社群經營與文案'],
+            keyword: '民視三檔節目 × 新聞稿曝光',
+            summary: '全程協助參與《美鳳有約》《消費高手》《元氣加油站》錄製，並撰寫與娘家保健生技合作之民視新聞網新聞稿。',
+            responsibilities: [
+              '三檔電視節目錄製前期籌備與流程規劃',
+              '產品介紹與品牌故事腳本亮點對焦與棚內維護',
+              '撰寫新品上市與品牌合作新聞稿（民視新聞網）'
+            ],
+            details: '整合電視媒體與數位新聞曝光，將無抗養殖理念與產品優勢精準傳遞給目標家庭客群，大幅提升「無抗養殖第一品牌」市場信任度與潛在購買意願。'
+          },
+          {
+            id: 5,
+            title: '「職人雞」無抗養殖社群經營、文案與視覺設計',
+            skills: ['社群經營與文案', '美編設計'],
+            keyword: '月均 4 篇 × 公益暖心企劃',
+            summary: '經營官網、官方 LINE 與社群，產出無抗養殖科普、4/2 世界自閉症關注日×母親節公益企劃與春節出貨公告。',
+            responsibilities: [
+              '官網、官方 LINE 與 FB/IG 社群內容維運',
+              '月均 4 篇情境式文案與低廣告感 Banner 設計',
+              '公益活動企劃文案與節慶檔期視覺製作'
+            ],
+            details: '以「無抗生素養殖」為核心，將飼養過程、中藥草配方與 SGS 檢驗轉化為具信賴感的圖文內容，並透過公益合作強化社會企業正面形象。'
+          }
+        ]
+      },
+      {
+        id: 'ude',
+        number: '03',
+        shortName: '優德室內設計',
+        name: '優德室內設計 UDé Interior Design',
+        brandTag: '國際獲獎空間設計品牌',
+        role: '行銷企劃 / 影片剪輯',
+        period: '2024/04 - 2024/11',
+        coreDuty: '主導官網與社群內容營運、空間敘事文案、短影音 Reels 製作與品牌視覺出版。',
+        palette: { bg: 'from-[#EDEAE6] to-[#DFD9D1]', badge: 'bg-stoneBg text-ink' },
+        projects: [
+          {
+            id: 6,
+            title: '空間美學社群經營與敘事型作品文案',
+            skills: ['社群經營與文案'],
+            keyword: 'IG 4,361+ 粉絲 × 月均 4 篇',
+            summary: '經營 4,361+ 粉絲官方社群，將住宅空間與 3D 渲染圖轉譯為具敘事溫度的作品文案。',
+            responsibilities: [
+              'FB / IG 官方社群版面營運與粉絲互動維護',
+              '實景空間作品與 3D 渲染圖情境式文案撰寫',
+              '結合業主背景、坪數格局與建材巧思轉譯'
+            ],
+            details: '代表作包含《苒冉｜Circle of life》、《蘊育｜Cradle of Anticipation》、《第一號協奏曲｜Concerto No.1》（41坪現代法式風）與《豐邑風禾》3D 渲染圖介紹，兼顧品牌專業與居家溫度。'
+          },
+          {
+            id: 7,
+            title: '室內設計 Reels 短影音企劃、側錄與剪輯',
+            skills: ['影音企劃剪輯'],
+            keyword: 'IG Reels × 新作開箱',
+            summary: '獨立負責品牌短影音腳本、側錄與剪輯，涵蓋作品解析、3D 渲染分享與新作開箱。',
+            responsibilities: [
+              '規劃專業性、趣味性與日常感多元影音主題',
+              '空間新作現場側錄與剪輯節奏把控',
+              '短影音發布排程與社群互動優化'
+            ],
+            details: '獨立執行《苒冉》新作開箱、《第一號協奏曲》空間解析、《豐邑風禾》3D 渲染分享等短影音企劃、側錄、剪輯與發布，以多元切角吸引不同興趣受眾。'
+          },
+          {
+            id: 8,
+            title: '品牌節慶圖文、獲獎快訊與年刊桌曆美編',
+            skills: ['美編設計'],
+            keyword: '品牌年刊 × 國際獎項視覺',
+            summary: '統籌社群專題美編、London Design Awards 得獎快訊、節慶視覺，並協助製作年度品牌年刊集與桌曆。',
+            responsibilities: [
+              '居家風格專題（美式風等）與節慶社群圖卡美編',
+              'London Design Awards 國際得獎快訊視覺製作',
+              '協助規劃製作實體品牌年刊集與品牌桌曆'
+            ],
+            details: '建立一致化的高質感品牌視覺識別，涵蓋端午公休表、中秋祝福與國際設計獎項喜訊，並延伸至實體年刊集與品牌桌曆。'
+          }
+        ]
+      },
+      {
+        id: 'zhixing',
+        number: '04',
+        shortName: '炙星｜桃園社企中心',
+        name: '炙星股份有限公司｜桃園市政府社會企業中心標案',
+        brandTag: '政府標案履約 × 社會創新',
+        role: '標案履約 / 營運專員',
+        period: '2023/05 - 2024/03',
+        coreDuty: '統籌桃園社企中心標案履約、大型推廣市集、21 場講座手作與內部 SOP 系統化。',
+        palette: { bg: 'from-[#E8F0EC] to-[#D6E4DC]', badge: 'bg-sageTint text-sage' },
+        projects: [
+          {
+            id: 9,
+            title: '「社趣永續日」大型市集總召與媒體公關',
+            skills: ['活動／節目策劃', '社群經營與文案'],
+            keyword: '活動總召 × 大紀元報導',
+            summary: '擔任活動總召，主導政府提案、市集招商與 3 選 1 手作體驗規劃，並撰寫新聞稿獲大紀元報導。',
+            responsibilities: [
+              '活動企劃發想、企畫書撰寫與政府提案報告',
+              '市集廠商邀約聯繫與活動場地動線規劃',
+              '撰寫活動新聞稿（刊登於大紀元）與結案統整'
+            ],
+            details: '以「市集交流、集點闖關、體驗活動（玩具拆解／流動創作／香皂手作 3 選 1）」三大主軸，搭配總價 1.5 萬抽獎活動拉近民眾距離，提升大眾對社會企業與永續發展的認知。'
+          },
+          {
+            id: 10,
+            title: '7 場創業講座 × 14 場社企手作體驗全流程籌辦',
+            skills: ['活動／節目策劃', '社群經營與文案'],
+            keyword: '21 場活動 × 月均 6-8 篇報導',
+            summary: '規劃執行 7 場創業講座與 14 場社企手作體驗，月均產出 6-8 篇講座精華筆記與活動報導。',
+            responsibilities: [
+              '籌辦 7 場新創創業講座（群眾集資、商業簡報等）',
+              '籌辦 14 場社企手作課程（舊 T 再生、單寧掛鐘等）',
+              '撰寫月均 6-8 篇精華筆記與團隊專訪',
+              '推動公司內部營運 SOP 與文件版本管理優化'
+            ],
+            details: '從講師聯繫、報名系統管理、物資籌備到現場執行與活動報導一條龍負責；同時於公司內部優化 SOP 流程，顯著提升跨部門專案推進效率。'
+          },
+          {
+            id: 11,
+            title: '桃園社企中心形象簡介影片與月度活動視覺',
+            skills: ['影音企劃剪輯', '美編設計'],
+            keyword: '腳本旁白配音 × 職人日視覺',
+            summary: '負責中心介紹影片腳本企劃與親自旁白錄製，並設計每月「桃園社企職人日」預告與休館招租視覺。',
+            responsibilities: [
+              '「認識社會企業」中心介紹影片腳本企劃',
+              '構思旁白內容並親自進行旁白配音錄製',
+              '設計每月「桃園社企職人日」預告與活動海報'
+            ],
+            details: '以清晰具吸引力的影音敘事傳達社企中心核心使命，並建立高辨識度的月度活動預告視覺系統，有效提升民眾報名參與率。'
+          }
+        ]
+      },
+      {
+        id: 'yiqi',
+        number: '05',
+        shortName: '翊棨｜3C 品牌群',
+        name: '翊棨股份有限公司｜3C 品牌群',
+        brandTag: '多品牌 3C 電商產品線',
+        role: '產品企劃專員',
+        period: '2021/12 - 2023/05',
+        coreDuty: '負責多品牌 3C 新品從廠商接洽、競品分析、視覺賣點企劃到 MOMO 上架與影音腳本。',
+        palette: { bg: 'from-[#F1ECE6] to-[#E5DDD2]', badge: 'bg-terracottaTint text-terracottaDark' },
+        projects: [
+          {
+            id: 12,
+            title: 'YOMIX 優迷 寶可夢官方聯名系列 & 磁吸快充策劃',
+            skills: ['3C 產品策劃'],
+            keyword: '寶可夢聯名 × MOMO 上架',
+            summary: '負責首波寶可夢正版授權 KH-2 兒童耳機與 P-Mag01 磁吸行動電源策劃、競品分析與 MOMO 上架（月均 1-2 品）。',
+            responsibilities: [
+              '廠商接洽、市場需求調查與競品規格評比規劃',
+              '產品受眾定位、賣點文案與包裝視覺溝通',
+              'MOMO 電商後台上架與專推頁面企劃'
+            ],
+            details: '代表作包含首次聯名之寶可夢手繪甜點風無線兒童耳機 KH-2（主打藍牙 5.2、35H 續航、外接 MIC）與 P-Mag01 磁吸 20W 雙線快充行動電源，成功擴大受眾並提升品牌知名度。'
+          },
+          {
+            id: 13,
+            title: 'WORKFIX / FAMMIX / ASKMii 多品牌 3C 新品策劃',
+            skills: ['3C 產品策劃'],
+            keyword: '多品牌矩陣 × 差異化定位',
+            summary: '主導支架筆電包、imrabbit 嬰兒監視器、雙串聯喇叭、GaN 快充與類紙膜等多品牌新品上市企劃。',
+            responsibilities: [
+              'WORKFIX 240g 輕奢磁吸支架筆電包：切入遠端辦公趨勢',
+              'FAMMIX imrabbit 兔寶寶嬰兒監視器：整合新 APP 與育兒痛點',
+              'ASKMii TWS 雙串聯喇叭、GaN 65W/100W 快充與類紙膜企劃'
+            ],
+            details: '依據不同產品支線與受眾痛點建立清晰賣點層次與競品評比表，同步協調包裝設計與電商銷售頁視覺，成功拓展品牌多元產品線。'
+          },
+          {
+            id: 14,
+            title: '3C 新品上市形象影片腳本與拍攝統籌',
+            skills: ['影音企劃剪輯', '3C 產品策劃'],
+            keyword: 'P-Mag01 影片 1.5 萬+ 次觀看',
+            summary: '針對上市新品發想痛點與功能腳本、協助拍攝與進度追蹤，YOMIX P-Mag01 影片突破 1.5 萬次觀看。',
+            responsibilities: [
+              '依據各新品核心賣點撰寫產品宣傳片分鏡腳本',
+              '協助現場拍攝執行與後製剪輯進度追蹤',
+              '確保影音成品如期配合新品上市檔期發布'
+            ],
+            details: '代表作包含《YOMIX P-Mag01 20W 磁吸式無線充電行動電源》（累積 1.5 萬+ 次觀看）、《寶可夢無線兒童耳機 KH-2》與《直插口袋行動電源》宣傳片。'
+          }
+        ]
+      },
+      {
+        id: 'yaxingtong',
+        number: '06',
+        shortName: '亞星通｜日系保養',
+        name: '亞星通股份有限公司｜日系保養品牌',
+        brandTag: '日系跨境美妝電商',
+        role: '行銷企劃助理',
+        period: '2021/06 - 2021/12',
+        coreDuty: '負責日系保養品牌分眾導購文案、部落格長文、低廣告感 Banner 與 Canva 短影音。',
+        palette: { bg: 'from-[#F5EDE8] to-[#EADAD1]', badge: 'bg-terracottaTint text-terracottaDark' },
+        projects: [
+          {
+            id: 15,
+            title: 'OZIO 歐姬兒／BELTA 分眾轉換文案與部落格長文',
+            skills: ['社群經營與文案'],
+            keyword: '月產 12 篇文案 ＋ 2-3 篇長文',
+            summary: '針對首購與回購客群撰寫高轉換情境文案，月產 12 篇社群文案與 2-3 篇深度部落格導購文章。',
+            responsibilities: [
+              '首購客與回購客分眾膚況痛點切角規劃',
+              '月產 12 篇高轉換社群促購文案',
+              '月產 2-3 篇真實心得感部落格長文導購'
+            ],
+            details: '切入敏感泛紅、乾燥細紋與體態管理痛點，代表文案如「一抹撫紋抗老×亮白淡斑，只需一瓶減去繁瑣保養步驟」、「早晚只需 8 秒的美肌公式」，有效提升點擊與回購意願。'
+          },
+          {
+            id: 16,
+            title: 'OZIO／SNOVA 低廣告感 Banner 設計與促銷短影音',
+            skills: ['美編設計', '影音企劃剪輯'],
+            keyword: 'Canva 月產 8 部｜6,138 次觀看',
+            summary: '設計低廣告感轉換型 Banner，並以 Canva 每月產出 8 部活動型／功效型短影音，單支最高 6,138 次觀看。',
+            responsibilities: [
+              'SNOVA 100% 海洋胎盤素低廣告感轉換 Banner 設計',
+              'OZIO 每月 8 部活動型與功效型短影音腳本與拍攝',
+              '運用 Canva 獨立完成短影音剪輯與視覺呈現'
+            ],
+            details: '以數據佐證與生活感視覺降低廣告排斥感；短影音代表作包含《Dr.今井愛推薦篇》（6,138 次觀看）、《限定新星組合篇》（6,067 次觀看）與《全效姊妹瓶篇》（5,993 次觀看）。'
+          }
+        ]
+      },
+      {
+        id: 'nanjing',
+        number: '07',
+        shortName: '南京青創學院',
+        name: '南京台灣青年創業學院（暑期實習）',
+        brandTag: '兩岸青年創業與文化活動提案',
+        role: '活動企劃實習生',
+        period: '2019/07 - 2019/08',
+        coreDuty: '於三週高壓實習期間獨立與團隊完成 4 場結合文化故事與生態觀察的完整活動提案。',
+        palette: { bg: 'from-[#ECEAE4] to-[#DED9CE]', badge: 'bg-stoneBg text-ink' },
+        projects: [
+          {
+            id: 17,
+            title: '青創日 × 雲水澗品牌再造 × 緣來就是你',
+            skills: ['活動／節目策劃'],
+            keyword: '3 週完成 4 場大型活動提案',
+            summary: '暑期實習期間與團隊於三週內提出 4 場完整企劃案，結合故事敘事與環境觀察強化活動沉浸感。',
+            responsibilities: [
+              '活動主題發想、宗旨訂定與完整流程企劃書撰寫',
+              '活動故事腳本撰寫、提案簡報製作與現場口頭提案',
+              '《緣來就是你》活動簡易空間平面圖繪製'
+            ],
+            details: '包含為解決實習單位網路資訊不足而創立的專屬活動《青創日》、結合園區生態與建築特色設定客群與色彩調性的《雲水澗》品牌再造案，以及結合穿越劇劇情專為單身族群設計的七夕《緣來就是你》企劃。'
+          }
+        ]
+      }
+    ];
+
+    const allSkills = ['全部作品', '教育產品研發', '活動／節目策劃', '3C 產品策劃', '社群經營與文案', '美編設計', '影音企劃剪輯'];
+    let activeSkill = '全部作品';
+
+    // ==================== 2. MEDIA STATE & INDEXEDDB PERSISTENCE ====================
+    const DEFAULT_TRANSFORM = { x: 0, y: 0, scale: 1, rotate: 0, fit: 'cover' };
+    // mediaStore keys: 'hero', 'project_1' ... 'project_17'
+    // value: { dataUrl, x, y, scale, rotate, fit }
+    const mediaState = {};
+
+    const DB_NAME = 'TinaPortfolioDB_v1';
+    const STORE_NAME = 'mediaStore';
+    let dbPromise = null;
+
+    function openDB() {
+      if (dbPromise) return dbPromise;
+      dbPromise = new Promise((resolve, reject) => {
+        try {
+          const req = indexedDB.open(DB_NAME, 1);
+          req.onupgradeneeded = (e) => {
+            const db = e.target.result;
+            if (!db.objectStoreNames.contains(STORE_NAME)) {
+              db.createObjectStore(STORE_NAME);
+            }
+          };
+          req.onsuccess = (e) => resolve(e.target.result);
+          req.onerror = (e) => reject(e.target.error);
+        } catch (err) {
+          reject(err);
+        }
+      });
+      return dbPromise;
+    }
+
+    async function dbSet(key, val) {
+      try {
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          tx.objectStore(STORE_NAME).put(val, key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = (e) => reject(e.target.error);
+        });
+      } catch (err) {
+        console.warn('IndexedDB save skipped:', err);
+      }
+    }
+
+    async function dbDelete(key) {
+      try {
+        const db = await openDB();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction(STORE_NAME, 'readwrite');
+          tx.objectStore(STORE_NAME).delete(key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = (e) => reject(e.target.error);
+        });
+      } catch (err) {
+        console.warn('IndexedDB delete skipped:', err);
+      }
+    }
+
+    async function dbLoadAll() {
+      // 1. Load preloaded embedded data (from exported standalone HTML) first
+      if (window.__PRELOADED_MEDIA__ && typeof window.__PRELOADED_MEDIA__ === 'object') {
+        Object.keys(window.__PRELOADED_MEDIA__).forEach(k => {
+          mediaState[k] = { ...DEFAULT_TRANSFORM, ...window.__PRELOADED_MEDIA__[k] };
+        });
+      }
+      // 2. Overlay any newer local edits stored in IndexedDB
+      try {
+        const db = await openDB();
+        await new Promise((resolve) => {
+          const tx = db.transaction(STORE_NAME, 'readonly');
+          const store = tx.objectStore(STORE_NAME);
+          const cursorReq = store.openCursor();
+          cursorReq.onsuccess = (e) => {
+            const cursor = e.target.result;
+            if (cursor) {
+              mediaState[cursor.key] = { ...DEFAULT_TRANSFORM, ...cursor.value };
+              cursor.continue();
+            } else {
+              resolve();
+            }
+          };
+          cursorReq.onerror = () => resolve();
+        });
+      } catch (err) {
+        console.warn('IndexedDB load skipped:', err);
+      }
+    }
+
+    // Compress uploaded image (max side 1600px, JPEG 0.88) to keep storage & export fast
+    function compressImageFile(file, maxSide = 1600, quality = 0.88) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error('讀取檔案失敗'));
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onerror = () => reject(new Error('圖片格式不支援'));
+          img.onload = () => {
+            let { width, height } = img;
+            if (width > maxSide || height > maxSide) {
+              if (width >= height) {
+                height = Math.round((height * maxSide) / width);
+                width = maxSide;
+              } else {
+                width = Math.round((width * maxSide) / height);
+                height = maxSide;
+              }
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#F3EFEA';
+            ctx.fillRect(0, 0, width, height);
+            ctx.drawImage(img, 0, 0, width, height);
+            const dataUrl = canvas.toDataURL('image/jpeg', quality);
+            resolve(dataUrl);
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Helper: generate consistent inline CSS for any adjusted image (100% WYSIWYG)
+    function getMediaImgStyle(item) {
+      if (!item) return '';
+      const x = Number(item.x || 0);
+      const y = Number(item.y || 0);
+      const scale = Number(item.scale || 1);
+      const rotate = Number(item.rotate || 0);
+      const fit = item.fit === 'contain' ? 'contain' : 'cover';
+      return `object-fit: ${fit}; transform: translate(${x}%, ${y}%) scale(${scale}) rotate(${rotate}deg); transform-origin: center center;`;
+    }
+
+    function applyStyleToImgEl(imgEl, item) {
+      if (!imgEl || !item) return;
+      imgEl.style.objectFit = item.fit === 'contain' ? 'contain' : 'cover';
+      imgEl.style.transform = `translate(${item.x || 0}%, ${item.y || 0}%) scale(${item.scale || 1}) rotate(${item.rotate || 0}deg)`;
+      imgEl.style.transformOrigin = 'center center';
+    }
+
+    // Reusable Pointer Drag-to-Pan binding
+    function attachDragToPan(containerEl, getStateFn, onUpdateFn) {
+      let dragging = false;
+      let startClientX = 0;
+      let startClientY = 0;
+      let startX = 0;
+      let startY = 0;
+
+      containerEl.addEventListener('pointerdown', (e) => {
+        const state = getStateFn();
+        if (!state || !state.dataUrl) return;
+        if (document.body.classList.contains('visitor-mode')) return;
+        dragging = true;
+        startClientX = e.clientX;
+        startClientY = e.clientY;
+        startX = Number(state.x || 0);
+        startY = Number(state.y || 0);
+        containerEl.classList.add('is-dragging');
+        if (containerEl.setPointerCapture) {
+          try { containerEl.setPointerCapture(e.pointerId); } catch (_) {}
+        }
+      });
+
+      containerEl.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const rect = containerEl.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const dxPct = ((e.clientX - startClientX) / rect.width) * 100;
+        const dyPct = ((e.clientY - startClientY) / rect.height) * 100;
+        const newX = Math.max(-50, Math.min(50, Math.round(startX + dxPct)));
+        const newY = Math.max(-50, Math.min(50, Math.round(startY + dyPct)));
+        onUpdateFn(newX, newY);
+      });
+
+      const endDrag = () => {
+        if (!dragging) return;
+        dragging = false;
+        containerEl.classList.remove('is-dragging');
+      };
+      containerEl.addEventListener('pointerup', endDrag);
+      containerEl.addEventListener('pointercancel', endDrag);
+    }
+
+    // ==================== 3. HERO PORTRAIT & ADJUSTER MODAL ====================
+    const portraitTrigger = document.getElementById('portraitTrigger');
+    const heroPortraitInput = document.getElementById('heroPortraitInput');
+    const heroPortraitImg = document.getElementById('heroPortraitImg');
+    const heroPortraitPlaceholder = document.getElementById('heroPortraitPlaceholder');
+    const heroHoverBadge = document.getElementById('heroHoverBadge');
+    const heroUploadPillBtn = document.getElementById('heroUploadPillBtn');
+    const heroUploadPillText = document.getElementById('heroUploadPillText');
+    const heroAdjustPillBtn = document.getElementById('heroAdjustPillBtn');
+
+    const heroAdjustModal = document.getElementById('heroAdjustModal');
+    const heroAdjustPanArea = document.getElementById('heroAdjustPanArea');
+    const heroAdjustPreviewImg = document.getElementById('heroAdjustPreviewImg');
+    const heroZoomSlider = document.getElementById('heroZoomSlider');
+    const heroZoomVal = document.getElementById('heroZoomVal');
+    const heroXSlider = document.getElementById('heroXSlider');
+    const heroXVal = document.getElementById('heroXVal');
+    const heroYSlider = document.getElementById('heroYSlider');
+    const heroYVal = document.getElementById('heroYVal');
+    const heroFitCoverBtn = document.getElementById('heroFitCoverBtn');
+    const heroFitContainBtn = document.getElementById('heroFitContainBtn');
+
+    let heroDraft = null;
+
+    function renderHeroPortrait() {
+      const item = mediaState['hero'];
+      if (item && item.dataUrl) {
+        heroPortraitImg.src = item.dataUrl;
+        applyStyleToImgEl(heroPortraitImg, item);
+        heroPortraitImg.classList.remove('hidden');
+        heroPortraitPlaceholder.classList.add('hidden');
+        heroHoverBadge.textContent = '點擊調整形象照構圖';
+        heroUploadPillText.textContent = '更換照片';
+        heroAdjustPillBtn.classList.remove('hidden');
+      } else {
+        heroPortraitImg.src = '';
+        heroPortraitImg.classList.add('hidden');
+        heroPortraitPlaceholder.classList.remove('hidden');
+        heroHoverBadge.textContent = '點擊上傳個人形象照';
+        heroUploadPillText.textContent = '上傳形象照';
+        heroAdjustPillBtn.classList.add('hidden');
+      }
+    }
+
+    function syncHeroAdjustUI() {
+      if (!heroDraft) return;
+      heroAdjustPreviewImg.src = heroDraft.dataUrl;
+      applyStyleToImgEl(heroAdjustPreviewImg, heroDraft);
+
+      const zoomPct = Math.round((heroDraft.scale || 1) * 100);
+      heroZoomSlider.value = zoomPct;
+      heroZoomVal.textContent = `${zoomPct}%`;
+      heroXSlider.value = heroDraft.x || 0;
+      heroXVal.textContent = `${heroDraft.x || 0}%`;
+      heroYSlider.value = heroDraft.y || 0;
+      heroYVal.textContent = `${heroDraft.y || 0}%`;
+
+      if (heroDraft.fit === 'contain') {
+        heroFitContainBtn.classList.add('bg-surface', 'text-ink', 'shadow-xs');
+        heroFitContainBtn.classList.remove('text-muted');
+        heroFitCoverBtn.classList.remove('bg-surface', 'text-ink', 'shadow-xs');
+        heroFitCoverBtn.classList.add('text-muted');
+      } else {
+        heroFitCoverBtn.classList.add('bg-surface', 'text-ink', 'shadow-xs');
+        heroFitCoverBtn.classList.remove('text-muted');
+        heroFitContainBtn.classList.remove('bg-surface', 'text-ink', 'shadow-xs');
+        heroFitContainBtn.classList.add('text-muted');
+      }
+    }
+
+    function openHeroAdjustModal() {
+      const current = mediaState['hero'];
+      if (!current || !current.dataUrl) {
+        heroPortraitInput.click();
+        return;
+      }
+      heroDraft = { ...DEFAULT_TRANSFORM, ...current };
+      syncHeroAdjustUI();
+      heroAdjustModal.classList.remove('hidden');
+      heroAdjustModal.classList.add('flex');
+      document.body.classList.add('modal-open');
+    }
+
+    function closeHeroAdjustModal() {
+      heroAdjustModal.classList.add('hidden');
+      heroAdjustModal.classList.remove('flex');
+      document.body.classList.remove('modal-open');
+      heroDraft = null;
+    }
+
+    portraitTrigger.addEventListener('click', () => {
+      if (document.body.classList.contains('visitor-mode')) return;
+      if (mediaState['hero'] && mediaState['hero'].dataUrl) {
+        openHeroAdjustModal();
+      } else {
+        heroPortraitInput.click();
+      }
+    });
+
+    heroUploadPillBtn.addEventListener('click', () => heroPortraitInput.click());
+    heroAdjustPillBtn.addEventListener('click', openHeroAdjustModal);
+
+    heroPortraitInput.addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const dataUrl = await compressImageFile(file);
+        mediaState['hero'] = { ...DEFAULT_TRANSFORM, dataUrl };
+        await dbSet('hero', mediaState['hero']);
+        renderHeroPortrait();
+        // Automatically open adjuster so user can immediately frame their portrait
+        openHeroAdjustModal();
+        showToast('形象照已上傳，可拖曳或縮放微調構圖');
+      } catch (err) {
+        showToast('圖片處理失敗，請換一張圖片試試');
+      }
+      heroPortraitInput.value = '';
+    });
+
+    // Hero Adjuster Controls
+    attachDragToPan(heroAdjustPanArea, () => heroDraft, (nx, ny) => {
+      if (!heroDraft) return;
+      heroDraft.x = nx;
+      heroDraft.y = ny;
+      syncHeroAdjustUI();
+    });
+
+    heroZoomSlider.addEventListener('input', (e) => {
+      if (!heroDraft) return;
+      heroDraft.scale = Number(e.target.value) / 100;
+      syncHeroAdjustUI();
+    });
+    document.getElementById('heroZoomOutBtn').addEventListener('click', () => {
+      if (!heroDraft) return;
+      heroDraft.scale = Math.max(0.5, Number(((heroDraft.scale || 1) - 0.1).toFixed(2)));
+      syncHeroAdjustUI();
+    });
+    document.getElementById('heroZoomInBtn').addEventListener('click', () => {
+      if (!heroDraft) return;
+      heroDraft.scale = Math.min(2.5, Number(((heroDraft.scale || 1) + 0.1).toFixed(2)));
+      syncHeroAdjustUI();
+    });
+    heroXSlider.addEventListener('input', (e) => {
+      if (!heroDraft) return;
+      heroDraft.x = Number(e.target.value);
+      syncHeroAdjustUI();
+    });
+    heroYSlider.addEventListener('input', (e) => {
+      if (!heroDraft) return;
+      heroDraft.y = Number(e.target.value);
+      syncHeroAdjustUI();
+    });
+    heroFitCoverBtn.addEventListener('click', () => {
+      if (!heroDraft) return;
+      heroDraft.fit = 'cover';
+      syncHeroAdjustUI();
+    });
+    heroFitContainBtn.addEventListener('click', () => {
+      if (!heroDraft) return;
+      heroDraft.fit = 'contain';
+      syncHeroAdjustUI();
+    });
+    document.getElementById('heroRotateBtn').addEventListener('click', () => {
+      if (!heroDraft) return;
+      heroDraft.rotate = ((heroDraft.rotate || 0) + 90) % 360;
+      syncHeroAdjustUI();
+    });
+    document.getElementById('heroResetBtn').addEventListener('click', () => {
+      if (!heroDraft) return;
+      heroDraft = { ...DEFAULT_TRANSFORM, dataUrl: heroDraft.dataUrl };
+      syncHeroAdjustUI();
+    });
+    document.getElementById('heroReplaceBtn').addEventListener('click', () => heroPortraitInput.click());
+    document.getElementById('heroRemoveBtn').addEventListener('click', async () => {
+      delete mediaState['hero'];
+      await dbDelete('hero');
+      renderHeroPortrait();
+      closeHeroAdjustModal();
+      showToast('已移除個人形象照');
+    });
+    document.getElementById('applyHeroAdjustBtn').addEventListener('click', async () => {
+      if (!heroDraft) return;
+      mediaState['hero'] = { ...heroDraft };
+      await dbSet('hero', mediaState['hero']);
+      renderHeroPortrait();
+      closeHeroAdjustModal();
+      showToast('已套用並儲存形象照構圖');
+    });
+    document.getElementById('closeHeroAdjustBtn').addEventListener('click', closeHeroAdjustModal);
+    document.getElementById('cancelHeroAdjustBtn').addEventListener('click', closeHeroAdjustModal);
+    document.getElementById('heroAdjustBackdrop').addEventListener('click', closeHeroAdjustModal);
+
+    // ==================== 4. SKILL FILTER & 7 COMPANY SECTIONS ====================
+    const skillFilterRow = document.getElementById('skillFilterRow');
+    const portfolioSectionsContainer = document.getElementById('portfolioSectionsContainer');
+    const filterStats = document.getElementById('filterStats');
+
+    function renderSkillFilter() {
+      skillFilterRow.innerHTML = allSkills.map(skill => {
+        const isActive = activeSkill === skill;
+        return `
+          <button type="button" data-skill="${skill}"
+            class="skill-filter-btn shrink-0 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all border ${
+              isActive
+                ? 'bg-terracotta text-white border-terracotta shadow-xs'
+                : 'bg-surface text-muted border-hairline hover:border-terracotta/60 hover:text-ink'
+            }">
+            ${skill}
+          </button>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.skill-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeSkill = btn.dataset.skill;
+          renderSkillFilter();
+          renderPortfolioSections();
+        });
+      });
+    }
+
+    function renderPortfolioSections() {
+      let totalProjects = 0;
+      let totalCompanies = 0;
+
+      const sectionsHtml = companiesData.map(company => {
+        const matchingProjects = company.projects.filter(project =>
+          activeSkill === '全部作品' || project.skills.includes(activeSkill)
+        );
+        if (matchingProjects.length === 0) return '';
+
+        totalCompanies += 1;
+        totalProjects += matchingProjects.length;
+
+        const gridCols = matchingProjects.length <= 2
+          ? 'grid-cols-1 md:grid-cols-2'
+          : 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3';
+
+        const cardsHtml = matchingProjects.map(project => {
+          const mediaItem = mediaState[`project_${project.id}`];
+          const hasImg = Boolean(mediaItem && mediaItem.dataUrl);
+
+          const coverHtml = hasImg
+            ? `<img src="${mediaItem.dataUrl}" alt="${project.title}" style="${getMediaImgStyle(mediaItem)}" class="w-full h-full pointer-events-none select-none" />`
+            : `
+              <div class="w-full h-full bg-gradient-to-br ${company.palette.bg} p-5 flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full border border-ink/10"></div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-surface/85 text-[11px] font-medium text-ink">${company.shortName}</span>
+                  <span class="font-display italic text-xs text-ink/60">No.${String(project.id).padStart(2, '0')}</span>
+                </div>
+                <div class="mt-3">
+                  <p class="text-[11px] tracking-widest uppercase text-ink/65 font-medium">${project.keyword}</p>
+                  <p class="font-serifTC text-base font-semibold text-ink mt-1 line-clamp-1">${project.title}</p>
+                </div>
+              </div>
+            `;
+
+          const skillsHtml = project.skills.map(s =>
+            `<span class="px-2.5 py-0.5 rounded-full bg-paper border border-hairline text-[11px] text-muted font-medium">${s}</span>`
+          ).join('');
+
+          return `
+            <article onclick="openProjectModal('${company.id}', ${project.id}, false)" role="button" tabindex="0"
+              class="group bg-surface rounded-2xl border border-hairline overflow-hidden shadow-xs hover:shadow-cardHover hover:border-terracotta/40 hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer focus:outline-none focus:ring-2 focus:ring-terracotta/40">
+              <!-- Unified 16:10 Cover -->
+              <div class="relative w-full aspect-[16/10] overflow-hidden bg-stoneBg border-b border-hairline/70">
+                ${coverHtml}
+                <!-- Quick Edit Button (edit-only) -->
+                <button type="button" onclick="event.stopPropagation(); openProjectModal('${company.id}', ${project.id}, true);"
+                  class="edit-only absolute bottom-2.5 right-2.5 px-3 py-1 rounded-full bg-surface/95 backdrop-blur-xs border border-hairline text-[11px] font-medium text-ink opacity-90 sm:opacity-0 group-hover:opacity-100 hover:bg-terracotta hover:text-white hover:border-terracotta transition-all shadow-sm">
+                  ${hasImg ? '調整圖片' : '上傳圖片'}
+                </button>
+              </div>
+              <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap gap-1.5 mb-3">${skillsHtml}</div>
+                  <h4 class="font-serifTC text-lg font-semibold text-ink group-hover:text-terracotta transition-colors leading-snug">
+                    ${project.title}
+                  </h4>
+                  <p class="mt-2 text-sm text-muted leading-relaxed line-clamp-3">
+                    ${project.summary}
+                  </p>
+                </div>
+                <div class="mt-5 pt-3.5 border-t border-hairline/70 flex items-center justify-between text-xs sm:text-sm font-medium text-ink group-hover:text-terracotta transition-colors">
+                  <span>查看專案詳情</span>
+                  <span class="transform group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        return `
+          <section class="company-section scroll-mt-24" aria-label="${company.name}">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-3 pb-4 mb-6 border-b border-hairline">
+              <div class="space-y-1.5">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <span class="font-display text-2xl sm:text-3xl font-semibold text-terracotta leading-none">${company.number}</span>
+                  <h3 class="font-serifTC text-xl sm:text-2xl font-semibold text-ink">${company.name}</h3>
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium ${company.palette.badge}">${company.brandTag}</span>
+                </div>
+                <p class="text-xs sm:text-sm text-muted">${company.coreDuty}</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 text-xs text-muted shrink-0">
+                <span class="px-3 py-1 rounded-full bg-surface border border-hairline font-medium text-ink">${company.role}</span>
+                <span class="px-3 py-1 rounded-full bg-paper border border-hairline">${company.period}</span>
+              </div>
+            </div>
+            <div class="grid ${gridCols} gap-6">${cardsHtml}</div>
+          </section>
+        `;
+      }).filter(Boolean).join('');
+
+      portfolioSectionsContainer.innerHTML = sectionsHtml;
+      filterStats.innerHTML = `<span class="w-2 h-2 rounded-full bg-sage"></span><span>顯示 ${totalCompanies} 個單位・共 ${totalProjects} 件作品</span>`;
+    }
+
+    // ==================== 5. PROJECT MODAL & INLINE IMAGE ADJUSTER ====================
+    const projectModal = document.getElementById('projectModal');
+    const modalBackdrop = document.getElementById('modalBackdrop');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalVisualBox = document.getElementById('modalVisualBox');
+    const modalUploadBtn = document.getElementById('modalUploadBtn');
+    const modalToggleAdjustBtn = document.getElementById('modalToggleAdjustBtn');
+    const modalImageInput = document.getElementById('modalImageInput');
+    const projAdjustPanel = document.getElementById('projAdjustPanel');
+
+    const projZoomSlider = document.getElementById('projZoomSlider');
+    const projZoomVal = document.getElementById('projZoomVal');
+    const projXSlider = document.getElementById('projXSlider');
+    const projXVal = document.getElementById('projXVal');
+    const projYSlider = document.getElementById('projYSlider');
+    const projYVal = document.getElementById('projYVal');
+    const projFitCoverBtn = document.getElementById('projFitCoverBtn');
+    const projFitContainBtn = document.getElementById('projFitContainBtn');
+
+    let currentModalCompany = null;
+    let currentModalProject = null;
+    let projSaveTimer = null;
+
+    function getCurrentProjectKey() {
+      return currentModalProject ? `project_${currentModalProject.id}` : null;
+    }
+
+    function scheduleProjectSave() {
+      const key = getCurrentProjectKey();
+      if (!key || !mediaState[key]) return;
+      clearTimeout(projSaveTimer);
+      projSaveTimer = setTimeout(() => {
+        dbSet(key, mediaState[key]);
+      }, 150);
+    }
+
+    function syncProjectAdjustControls() {
+      const key = getCurrentProjectKey();
+      const item = key ? mediaState[key] : null;
+      if (!item || !item.dataUrl) return;
+
+      const previewImg = modalVisualBox.querySelector('img');
+      if (previewImg) applyStyleToImgEl(previewImg, item);
+
+      const zoomPct = Math.round((item.scale || 1) * 100);
+      projZoomSlider.value = zoomPct;
+      projZoomVal.textContent = `${zoomPct}%`;
+      projXSlider.value = item.x || 0;
+      projXVal.textContent = `${item.x || 0}%`;
+      projYSlider.value = item.y || 0;
+      projYVal.textContent = `${item.y || 0}%`;
+
+      if (item.fit === 'contain') {
+        projFitContainBtn.classList.add('bg-surface', 'text-ink', 'shadow-xs');
+        projFitContainBtn.classList.remove('text-muted');
+        projFitCoverBtn.classList.remove('bg-surface', 'text-ink', 'shadow-xs');
+        projFitCoverBtn.classList.add('text-muted');
+      } else {
+        projFitCoverBtn.classList.add('bg-surface', 'text-ink', 'shadow-xs');
+        projFitCoverBtn.classList.remove('text-muted');
+        projFitContainBtn.classList.remove('bg-surface', 'text-ink', 'shadow-xs');
+        projFitContainBtn.classList.add('text-muted');
+      }
+    }
+
+    function renderModalVisual(company, project, autoOpenAdjust = false) {
+      const key = `project_${project.id}`;
+      const item = mediaState[key];
+      const hasImg = Boolean(item && item.dataUrl);
+
+      if (hasImg) {
+        modalVisualBox.classList.add('can-pan', 'show-grid');
+        modalVisualBox.innerHTML = `
+          <img src="${item.dataUrl}" alt="${project.title}" style="${getMediaImgStyle(item)}" class="w-full h-full pointer-events-none select-none" />
+          <div class="thirds-grid edit-only absolute inset-0">
+            <div class="absolute left-1/3 top-0 bottom-0 w-px bg-white/60 shadow-xs"></div>
+            <div class="absolute left-2/3 top-0 bottom-0 w-px bg-white/60 shadow-xs"></div>
+            <div class="absolute top-1/3 left-0 right-0 h-px bg-white/60 shadow-xs"></div>
+            <div class="absolute top-2/3 left-0 right-0 h-px bg-white/60 shadow-xs"></div>
+          </div>
+          <div class="edit-only absolute bottom-3 right-3 px-3 py-1 rounded-full bg-ink/60 text-white text-[11px] pointer-events-none">
+            按住圖片可拖曳調整位置
+          </div>
+        `;
+        modalUploadBtn.textContent = '更換圖片';
+        modalToggleAdjustBtn.classList.remove('hidden');
+        syncProjectAdjustControls();
+        if (autoOpenAdjust) {
+          projAdjustPanel.classList.remove('hidden');
+        }
+      } else {
+        modalVisualBox.classList.remove('can-pan', 'show-grid');
+        modalVisualBox.innerHTML = `
+          <div class="w-full h-full bg-gradient-to-br ${company.palette.bg} p-8 flex flex-col items-center justify-center text-center">
+            <span class="text-xs uppercase tracking-[0.2em] text-ink/60 mb-2">${project.keyword}</span>
+            <p class="font-serifTC text-xl sm:text-2xl font-semibold text-ink">${company.shortName}</p>
+            <p class="text-xs text-muted mt-1.5">${project.title}</p>
+          </div>
+        `;
+        modalUploadBtn.textContent = '上傳此專案圖片';
+        modalToggleAdjustBtn.classList.add('hidden');
+        projAdjustPanel.classList.add('hidden');
+      }
+    }
+
+    function openProjectModal(companyId, projectId, openAdjustDirect = false) {
+      const company = companiesData.find(c => c.id === companyId);
+      if (!company) return;
+      const project = company.projects.find(p => p.id === projectId);
+      if (!project) return;
+
+      currentModalCompany = company;
+      currentModalProject = project;
+
+      document.getElementById('modalCompanyBadge').textContent = `${company.number}｜${company.name}`;
+      document.getElementById('modalTenure').textContent = company.period;
+      document.getElementById('modalRole').textContent = `任職職稱：${company.role}`;
+      document.getElementById('modalTitle').textContent = project.title;
+
+      document.getElementById('modalSkills').innerHTML = project.skills.map(s =>
+        `<span class="px-3 py-1 rounded-full bg-surface border border-hairline text-xs font-medium text-ink">${s}</span>`
+      ).join('');
+
+      document.getElementById('modalResponsibilities').innerHTML = project.responsibilities.map(item =>
+        `<li>${item}</li>`
+      ).join('');
+
+      document.getElementById('modalDetails').textContent = project.details;
+
+      projAdjustPanel.classList.add('hidden');
+      renderModalVisual(company, project, openAdjustDirect);
+
+      projectModal.classList.remove('hidden');
+      projectModal.classList.add('flex');
+      document.body.classList.add('modal-open');
+
+      // If user clicked "上傳圖片" shortcut on a card without an image yet, trigger file picker
+      if (openAdjustDirect && !(mediaState[`project_${project.id}`] && mediaState[`project_${project.id}`].dataUrl)) {
+        modalImageInput.click();
+      }
+    }
+
+    function closeProjectModal() {
+      projectModal.classList.add('hidden');
+      projectModal.classList.remove('flex');
+      document.body.classList.remove('modal-open');
+      renderPortfolioSections();
+    }
+
+    closeModalBtn.addEventListener('click', closeProjectModal);
+    modalBackdrop.addEventListener('click', closeProjectModal);
+
+    // Drag to pan inside project modal
+    attachDragToPan(modalVisualBox, () => {
+      const k = getCurrentProjectKey();
+      return k ? mediaState[k] : null;
+    }, (nx, ny) => {
+      const k = getCurrentProjectKey();
+      if (!k || !mediaState[k]) return;
+      mediaState[k].x = nx;
+      mediaState[k].y = ny;
+      syncProjectAdjustControls();
+      scheduleProjectSave();
+    });
+
+    modalToggleAdjustBtn.addEventListener('click', () => {
+      projAdjustPanel.classList.toggle('hidden');
+    });
+
+    modalUploadBtn.addEventListener('click', () => modalImageInput.click());
+    document.getElementById('projReplaceBtn').addEventListener('click', () => modalImageInput.click());
+
+    modalImageInput.addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      const key = getCurrentProjectKey();
+      if (!file || !key || !currentModalCompany || !currentModalProject) return;
+      try {
+        const dataUrl = await compressImageFile(file);
+        mediaState[key] = { ...DEFAULT_TRANSFORM, dataUrl };
+        await dbSet(key, mediaState[key]);
+        renderModalVisual(currentModalCompany, currentModalProject, true);
+        renderPortfolioSections();
+        showToast('已上傳專案圖片，可拖曳或使用下方滑桿調整');
+      } catch (err) {
+        showToast('圖片處理失敗，請換一張圖片試試');
+      }
+      modalImageInput.value = '';
+    });
+
+    function updateCurrentProjectMedia(mutator) {
+      const key = getCurrentProjectKey();
+      if (!key || !mediaState[key]) return;
+      mutator(mediaState[key]);
+      syncProjectAdjustControls();
+      renderPortfolioSections();
+      scheduleProjectSave();
+    }
+
+    projZoomSlider.addEventListener('input', (e) => updateCurrentProjectMedia(m => { m.scale = Number(e.target.value) / 100; }));
+    document.getElementById('projZoomOutBtn').addEventListener('click', () => updateCurrentProjectMedia(m => { m.scale = Math.max(0.5, Number(((m.scale || 1) - 0.1).toFixed(2))); }));
+    document.getElementById('projZoomInBtn').addEventListener('click', () => updateCurrentProjectMedia(m => { m.scale = Math.min(2.5, Number(((m.scale || 1) + 0.1).toFixed(2))); }));
+    projXSlider.addEventListener('input', (e) => updateCurrentProjectMedia(m => { m.x = Number(e.target.value); }));
+    projYSlider.addEventListener('input', (e) => updateCurrentProjectMedia(m => { m.y = Number(e.target.value); }));
+    projFitCoverBtn.addEventListener('click', () => updateCurrentProjectMedia(m => { m.fit = 'cover'; }));
+    projFitContainBtn.addEventListener('click', () => updateCurrentProjectMedia(m => { m.fit = 'contain'; }));
+    document.getElementById('projRotateBtn').addEventListener('click', () => updateCurrentProjectMedia(m => { m.rotate = ((m.rotate || 0) + 90) % 360; }));
+    document.getElementById('projResetBtn').addEventListener('click', () => updateCurrentProjectMedia(m => {
+      m.x = 0; m.y = 0; m.scale = 1; m.rotate = 0; m.fit = 'cover';
+    }));
+    document.getElementById('projRemoveBtn').addEventListener('click', async () => {
+      const key = getCurrentProjectKey();
+      if (!key) return;
+      delete mediaState[key];
+      await dbDelete(key);
+      renderModalVisual(currentModalCompany, currentModalProject, false);
+      renderPortfolioSections();
+      showToast('已移除此專案圖片');
+    });
+
+    // ==================== 6. VISITOR MODE & STANDALONE HTML EXPORT ====================
+    const toggleModeBtn = document.getElementById('toggleModeBtn');
+    const toggleModeLabel = document.getElementById('toggleModeLabel');
+    const modeDot = document.getElementById('modeDot');
+    const exportHtmlBtn = document.getElementById('exportHtmlBtn');
+
+    function setVisitorMode(isVisitor) {
+      if (isVisitor) {
+        document.body.classList.add('visitor-mode');
+        toggleModeLabel.textContent = '返回編輯模式';
+        modeDot.classList.remove('bg-terracotta');
+        modeDot.classList.add('bg-sage');
+      } else {
+        document.body.classList.remove('visitor-mode');
+        toggleModeLabel.textContent = '訪客預覽模式';
+        modeDot.classList.add('bg-terracotta');
+        modeDot.classList.remove('bg-sage');
+      }
+    }
+
+    toggleModeBtn.addEventListener('click', () => {
+      const next = !document.body.classList.contains('visitor-mode');
+      setVisitorMode(next);
+      showToast(next ? '已切換為「訪客預覽模式」（隱藏所有編輯按鈕）' : '已切換回「編輯模式」');
+    });
+
+    exportHtmlBtn.addEventListener('click', () => {
+      try {
+        // Clone current document HTML cleanly
+        const docClone = document.documentElement.cloneNode(true);
+        // Set default mode of exported file to pure visitor mode
+        const bodyClone = docClone.querySelector('body');
+        if (bodyClone) {
+          bodyClone.setAttribute('data-default-mode', 'visitor');
+          bodyClone.classList.add('visitor-mode');
+          bodyClone.classList.remove('modal-open');
+        }
+        // Close any open modals in the exported snapshot
+        ['projectModal', 'heroAdjustModal', 'mobileDrawer'].forEach(id => {
+          const el = docClone.querySelector(`#${id}`);
+          if (el) {
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+          }
+        });
+        // Embed all current mediaState JSON into the preloaded script tag
+        const preloadScript = docClone.querySelector('#preloaded-media-script');
+        if (preloadScript) {
+          const safeJson = JSON.stringify(mediaState).replace(/<\/script/gi, '<\\/script');
+          preloadScript.textContent = `window.__PRELOADED_MEDIA__ = ${safeJson};`;
+        }
+
+        const htmlString = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'tina-portfolio.html';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast('已下載含圖獨立網頁檔 tina-portfolio.html（預設純淨訪客模式）');
+      } catch (err) {
+        showToast('匯出失敗，請稍後再試');
+      }
+    });
+
+    // ==================== 7. RESUME TABS ====================
+    const resumeTabs = document.querySelectorAll('.resume-tab');
+    const resumePanels = document.querySelectorAll('.resume-panel');
+
+    resumeTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        resumeTabs.forEach(t => {
+          t.classList.remove('bg-surface', 'text-ink', 'shadow-xs');
+          t.classList.add('text-muted');
+        });
+        tab.classList.add('bg-surface', 'text-ink', 'shadow-xs');
+        tab.classList.remove('text-muted');
+
+        resumePanels.forEach(panel => panel.classList.add('hidden'));
+        const target = document.getElementById(`tab-${tab.dataset.tab}`);
+        if (target) target.classList.remove('hidden');
+      });
+    });
+
+    // ==================== 8. CONTACT INQUIRY FORM ====================
+    let inquiryMode = 'freelance';
+    const selectedChips = new Set();
+
+    const chipsConfig = {
+      freelance: ['品牌社群代操與文案', '短影音企劃與剪輯', '活動／展覽／工作坊統籌', '視覺美編與課程產品企劃'],
+      interview: ['專案經理 (PM)', '產品企劃', '行銷企劃', '教育產品研發', '品牌內容營運']
+    };
+
+    const modeFreelanceBtn = document.getElementById('modeFreelance');
+    const modeInterviewBtn = document.getElementById('modeInterview');
+    const quickChipsContainer = document.getElementById('quickChipsContainer');
+
+    function renderQuickChips() {
+      selectedChips.clear();
+      quickChipsContainer.innerHTML = chipsConfig[inquiryMode].map(label => `
+        <button type="button" data-chip="${label}" class="chip-btn px-3 py-1.5 rounded-full text-xs font-medium border border-hairline bg-paper text-muted hover:border-terracotta transition-colors">
+          + ${label}
+        </button>
+      `).join('');
+
+      document.querySelectorAll('.chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.chip;
+          if (selectedChips.has(val)) {
+            selectedChips.delete(val);
+            btn.classList.remove('bg-terracottaTint', 'text-terracottaDark', 'border-terracotta');
+            btn.classList.add('bg-paper', 'text-muted', 'border-hairline');
+            btn.textContent = `+ ${val}`;
+          } else {
+            selectedChips.add(val);
+            btn.classList.add('bg-terracottaTint', 'text-terracottaDark', 'border-terracotta');
+            btn.classList.remove('bg-paper', 'text-muted', 'border-hairline');
+            btn.textContent = `✓ ${val}`;
+          }
+        });
+      });
+    }
+
+    function setInquiryMode(mode) {
+      inquiryMode = mode;
+      if (mode === 'freelance') {
+        modeFreelanceBtn.classList.add('bg-terracotta', 'text-white');
+        modeFreelanceBtn.classList.remove('text-muted');
+        modeInterviewBtn.classList.remove('bg-terracotta', 'text-white');
+        modeInterviewBtn.classList.add('text-muted');
+      } else {
+        modeInterviewBtn.classList.add('bg-terracotta', 'text-white');
+        modeInterviewBtn.classList.remove('text-muted');
+        modeFreelanceBtn.classList.remove('bg-terracotta', 'text-white');
+        modeFreelanceBtn.classList.add('text-muted');
+      }
+      renderQuickChips();
+    }
+
+    modeFreelanceBtn.addEventListener('click', () => setInquiryMode('freelance'));
+    modeInterviewBtn.addEventListener('click', () => setInquiryMode('interview'));
+    renderQuickChips();
+
+    function buildInquiryText() {
+      const name = document.getElementById('senderName').value.trim() || '（未填寫）';
+      const org = document.getElementById('senderOrg').value.trim() || '（個人 / 未填寫）';
+      const contact = document.getElementById('senderContact').value.trim() || '（未填寫）';
+      const msg = document.getElementById('senderMessage').value.trim() || '（未填寫）';
+      const modeLabel = inquiryMode === 'freelance' ? '接案詢價' : '面試邀約';
+      const topics = selectedChips.size > 0 ? Array.from(selectedChips).join('、') : '一般洽談';
+
+      const subject = `【${modeLabel}】${org} ${name} — 聯繫陳妤瑄 Tina`;
+      const body = `您好 Tina：\n\n我是來自 ${org} 的 ${name}，透過您的個人作品集網站聯繫您。\n\n【洽談類型】${modeLabel}\n【相關項目】${topics}\n【聯絡方式】${contact}\n\n【詳細說明】\n${msg}\n\n期待您的回覆，謝謝！`;
+      return { subject, body };
+    }
+
+    document.getElementById('inquiryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const { subject, body } = buildInquiryText();
+      window.location.href = `mailto:tina55635v90@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      showToast('正在開啟您的預設郵件軟體...');
+    });
+
+    document.getElementById('copyInquiryBtn').addEventListener('click', () => {
+      const { subject, body } = buildInquiryText();
+      copyText(`${subject}\n\n${body}`, '已複製邀請內容，可直接貼上寄送！');
+    });
+
+    // ==================== 9. CLIPBOARD, TOAST, DRAWER, ESC & SCROLL REVEAL ====================
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2800);
+    }
+
+    function copyText(text, successMsg) {
+      try {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        showToast(successMsg || '已複製到剪貼簿');
+      } catch (err) {
+        showToast('複製失敗，請手動選取複製');
+      }
+    }
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const drawerBackdrop = document.getElementById('drawerBackdrop');
+    const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+
+    function openDrawer() {
+      mobileDrawer.classList.remove('hidden');
+      document.body.classList.add('modal-open');
+    }
+    function closeDrawer() {
+      mobileDrawer.classList.add('hidden');
+      document.body.classList.remove('modal-open');
+    }
+
+    mobileMenuBtn.addEventListener('click', openDrawer);
+    closeDrawerBtn.addEventListener('click', closeDrawer);
+    drawerBackdrop.addEventListener('click', closeDrawer);
+    document.querySelectorAll('.drawer-link').forEach(link => link.addEventListener('click', closeDrawer));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!heroAdjustModal.classList.contains('hidden')) closeHeroAdjustModal();
+        if (!projectModal.classList.contains('hidden')) closeProjectModal();
+      }
+    });
+
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
+
+    // ==================== 10. INITIALIZE APP ====================
+    (async function initApp() {
+      if (document.body.getAttribute('data-default-mode') === 'visitor') {
+        setVisitorMode(true);
+      }
+      await dbLoadAll();
+      renderHeroPortrait();
+      renderSkillFilter();
+      renderPortfolioSections();
+    })();
+  </script>
+</body>
+</html>
